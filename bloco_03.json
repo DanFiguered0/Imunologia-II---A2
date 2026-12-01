@@ -1,0 +1,472 @@
+[
+  {
+    "id": "COMP-011",
+    "tema": "Hipersensibilidades",
+    "enunciado": "Uma paciente desenvolve eczema 48 horas após contato com níquel. Qual mecanismo explica a lesão?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "IgE contra níquel e choque sistêmico obrigatório.",
+        "justificativa": "Dermatite de contato típica é tardia e localizada.",
+        "correta": false
+      },
+      {
+        "letra": "B",
+        "texto": "IgG estimulando receptor de TSH.",
+        "justificativa": "É mecanismo de Graves.",
+        "correta": false
+      },
+      {
+        "letra": "C",
+        "texto": "Deposição de imunocomplexos circulantes.",
+        "justificativa": "Não é o mecanismo típico do eczema de contato.",
+        "correta": false
+      },
+      {
+        "letra": "D",
+        "texto": "Ativação de células T sensibilizadas por antígenos associados ao contato.",
+        "justificativa": "Células T e citocinas causam inflamação cutânea tardia.",
+        "correta": true
+      },
+      {
+        "letra": "E",
+        "texto": "Deficiência de C3 como causa necessária.",
+        "justificativa": "Não é necessária deficiência do complemento.",
+        "correta": false
+      }
+    ],
+    "gabarito": "D",
+    "resolucao_comentada": "Células T e citocinas causam inflamação cutânea tardia.",
+    "origem": "Complementar",
+    "referencia": "Aula 10; ED 10",
+    "dificuldade": "equivalente",
+    "imagem": null,
+    "adaptada": false,
+    "referencia_complementar": "Conhecimento imunológico geral para ressalvas e aprofundamento; sem verificação bibliográfica externa nesta etapa.",
+    "revisao": "Revisão de coerência científica e estrutural; sem consulta bibliográfica externa independente."
+  },
+  {
+    "id": "COMP-012",
+    "tema": "Hipersensibilidades",
+    "enunciado": "Associe os mecanismos: I) IgE e mastócitos; II) anticorpos contra receptores; III) complexos solúveis depositados; IV) T efetores. Qual sequência de exemplos é correta?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Anafilaxia; Graves; doença do soro; PPD.",
+        "justificativa": "Cada exemplo corresponde respectivamente aos tipos I, II, III e IV.",
+        "correta": true
+      },
+      {
+        "letra": "B",
+        "texto": "Graves; anafilaxia; PPD; doença do soro.",
+        "justificativa": "Graves é tipo II, anafilaxia é tipo I, PPD é tipo IV e doença do soro é tipo III: todas as posições estão invertidas.",
+        "correta": false
+      },
+      {
+        "letra": "C",
+        "texto": "PPD; Graves; anafilaxia; doença do soro.",
+        "justificativa": "PPD é tipo IV, Graves é tipo II, anafilaxia é tipo I e doença do soro é tipo III; apenas Graves está na posição correta.",
+        "correta": false
+      },
+      {
+        "letra": "D",
+        "texto": "Anafilaxia; doença do soro; Graves; PPD.",
+        "justificativa": "Troca tipos II e III.",
+        "correta": false
+      },
+      {
+        "letra": "E",
+        "texto": "Doença do soro; PPD; Graves; anafilaxia.",
+        "justificativa": "Doença do soro é III, PPD é IV, Graves é II e anafilaxia é I; nenhuma posição corresponde à sequência I–IV.",
+        "correta": false
+      }
+    ],
+    "gabarito": "A",
+    "resolucao_comentada": "Cada exemplo corresponde respectivamente aos tipos I, II, III e IV.",
+    "origem": "Complementar",
+    "referencia": "Aula 10, slides 6–9; ED 10",
+    "dificuldade": "superior",
+    "imagem": null,
+    "adaptada": false,
+    "referencia_complementar": "Conhecimento imunológico geral para ressalvas e aprofundamento; sem verificação bibliográfica externa nesta etapa.",
+    "revisao": "Revisão de coerência científica e estrutural; sem consulta bibliográfica externa independente."
+  },
+  {
+    "id": "COMP-013",
+    "tema": "Imunodeficiências",
+    "enunciado": "Uma variante de HIV utiliza CCR5. Em indivíduo sem CCR5 funcional, qual consequência é esperada?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Ausência de CD4 em todos os linfócitos.",
+        "justificativa": "CCR5 e CD4 são moléculas distintas.",
+        "correta": false
+      },
+      {
+        "letra": "B",
+        "texto": "Proteção absoluta contra todas as variantes do HIV.",
+        "justificativa": "Variantes que utilizam CXCR4 podem infectar.",
+        "correta": false
+      },
+      {
+        "letra": "C",
+        "texto": "Redução da entrada de variantes dependentes de CCR5.",
+        "justificativa": "A entrada exige receptor CD4 e correceptor compatível.",
+        "correta": true
+      },
+      {
+        "letra": "D",
+        "texto": "Aumento obrigatório da replicação viral.",
+        "justificativa": "A ausência do correceptor dificulta entrada das variantes dependentes.",
+        "correta": false
+      },
+      {
+        "letra": "E",
+        "texto": "Bloqueio da produção de anticorpos por plasmócitos.",
+        "justificativa": "CCR5 não é requisito universal da secreção de anticorpos.",
+        "correta": false
+      }
+    ],
+    "gabarito": "C",
+    "resolucao_comentada": "A entrada exige receptor CD4 e correceptor compatível.",
+    "origem": "Complementar",
+    "referencia": "Aula 11; ED 25",
+    "dificuldade": "equivalente",
+    "imagem": null,
+    "adaptada": false,
+    "referencia_complementar": "Conhecimento imunológico geral para ressalvas e aprofundamento; sem verificação bibliográfica externa nesta etapa.",
+    "imagem_comentada": {
+      "arquivo": "assets/aula_11_p29.png",
+      "fonte": "Aula 11, página 29",
+      "exibir_apos_resposta": true
+    },
+    "revisao": "Revisão de coerência científica e estrutural; sem consulta bibliográfica externa independente."
+  },
+  {
+    "id": "COMP-014",
+    "tema": "Imunodeficiências",
+    "enunciado": "Paciente com HIV avançado apresenta infecções oportunistas apesar de possuir linfócitos B. Qual alteração explica o quadro?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Aumento da cooperação T-B.",
+        "justificativa": "A perda de CD4 reduz essa cooperação.",
+        "correta": false
+      },
+      {
+        "letra": "B",
+        "texto": "Perda exclusiva de IgE.",
+        "justificativa": "O comprometimento é amplo.",
+        "correta": false
+      },
+      {
+        "letra": "C",
+        "texto": "Ausência obrigatória de todos os neutrófilos.",
+        "justificativa": "HIV não exige neutropenia total para causar imunodeficiência.",
+        "correta": false
+      },
+      {
+        "letra": "D",
+        "texto": "Ativação constitutiva de macrófagos por CD4.",
+        "justificativa": "A perda de auxílio T prejudica ativação apropriada.",
+        "correta": false
+      },
+      {
+        "letra": "E",
+        "texto": "Redução de auxílio T a macrófagos, B e respostas citotóxicas.",
+        "justificativa": "CD4 coordena múltiplos braços da imunidade adaptativa.",
+        "correta": true
+      }
+    ],
+    "gabarito": "E",
+    "resolucao_comentada": "CD4 coordena múltiplos braços da imunidade adaptativa.",
+    "origem": "Complementar",
+    "referencia": "Aula 11; ED 26",
+    "dificuldade": "equivalente",
+    "imagem": null,
+    "adaptada": false,
+    "referencia_complementar": "Conhecimento imunológico geral para ressalvas e aprofundamento; sem verificação bibliográfica externa nesta etapa.",
+    "revisao": "Revisão de coerência científica e estrutural; sem consulta bibliográfica externa independente."
+  },
+  {
+    "id": "COMP-015",
+    "tema": "Imunodeficiências",
+    "enunciado": "Após quimioterapia, paciente desenvolve neutropenia e infecções bacterianas. Qual classificação é adequada?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Primária por mutação obrigatória de RAG.",
+        "justificativa": "O quadro surgiu após tratamento, sem evidência de mutação.",
+        "correta": false
+      },
+      {
+        "letra": "B",
+        "texto": "Secundária por supressão da hematopoiese.",
+        "justificativa": "Quimioterapia pode reduzir produção de leucócitos.",
+        "correta": true
+      },
+      {
+        "letra": "C",
+        "texto": "Primária por aplasia tímica.",
+        "justificativa": "Não explica o início associado ao tratamento.",
+        "correta": false
+      },
+      {
+        "letra": "D",
+        "texto": "Hipersensibilidade III.",
+        "justificativa": "Imunocomplexos não explicam neutropenia medular descrita.",
+        "correta": false
+      },
+      {
+        "letra": "E",
+        "texto": "Deficiência seletiva congênita de IgA.",
+        "justificativa": "Não corresponde ao defeito observado.",
+        "correta": false
+      }
+    ],
+    "gabarito": "B",
+    "resolucao_comentada": "Quimioterapia pode reduzir produção de leucócitos.",
+    "origem": "Complementar",
+    "referencia": "Aula 11, slide 7; ED 24",
+    "dificuldade": "consolidação",
+    "imagem": null,
+    "adaptada": false,
+    "referencia_complementar": "Conhecimento imunológico geral para ressalvas e aprofundamento; sem verificação bibliográfica externa nesta etapa.",
+    "revisao": "Revisão de coerência científica e estrutural; sem consulta bibliográfica externa independente."
+  },
+  {
+    "id": "COMP-016",
+    "tema": "Imunodeficiências",
+    "enunciado": "Uma criança apresenta mutações bialélicas com perda completa de função de RAG1. Qual perfil é esperado?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "T e B normais, NK ausentes.",
+        "justificativa": "RAG é necessário à recombinação dos receptores T e B.",
+        "correta": false
+      },
+      {
+        "letra": "B",
+        "texto": "B normais e ausência exclusiva de neutrófilos.",
+        "justificativa": "Neutrófilos não dependem de recombinação V(D)J.",
+        "correta": false
+      },
+      {
+        "letra": "C",
+        "texto": "Apenas ausência de IgE.",
+        "justificativa": "O defeito antecede a maturação de B e T.",
+        "correta": false
+      },
+      {
+        "letra": "D",
+        "texto": "Redução grave de T e B maduros, com NK relativamente preservadas.",
+        "justificativa": "RAG permite recombinação V(D)J; NK não dependem desse processo.",
+        "correta": true
+      },
+      {
+        "letra": "E",
+        "texto": "Aumento de diversidade de TCR.",
+        "justificativa": "A perda de RAG impede a geração normal de diversidade.",
+        "correta": false
+      }
+    ],
+    "gabarito": "D",
+    "resolucao_comentada": "RAG permite recombinação V(D)J; NK não dependem desse processo.",
+    "origem": "Complementar",
+    "referencia": "Aula 11; ED 18,21",
+    "dificuldade": "superior",
+    "imagem": null,
+    "adaptada": false,
+    "referencia_complementar": "Conhecimento imunológico geral para ressalvas e aprofundamento; sem verificação bibliográfica externa nesta etapa.",
+    "revisao": "Revisão de coerência científica e estrutural; sem consulta bibliográfica externa independente."
+  },
+  {
+    "id": "COMP-017",
+    "tema": "Imunodeficiências",
+    "enunciado": "Em criança com deficiência de ADA, qual mecanismo explica imunodeficiência combinada?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Acúmulo de metabólitos purínicos tóxicos aos linfócitos.",
+        "justificativa": "A deficiência de ADA favorece acúmulo de desoxiadenosina e dATP, prejudicando sobrevivência linfocitária.",
+        "correta": true
+      },
+      {
+        "letra": "B",
+        "texto": "Falha exclusiva na síntese de histamina.",
+        "justificativa": "Não explica o defeito de maturação linfocitária.",
+        "correta": false
+      },
+      {
+        "letra": "C",
+        "texto": "Ausência de receptor FcεRI.",
+        "justificativa": "Afeta alergia, não a causa metabólica de SCID.",
+        "correta": false
+      },
+      {
+        "letra": "D",
+        "texto": "Excesso de recombinação V(D)J por RAG.",
+        "justificativa": "ADA atua no metabolismo de purinas.",
+        "correta": false
+      },
+      {
+        "letra": "E",
+        "texto": "Defeito isolado na adesão neutrofílica.",
+        "justificativa": "É mecanismo de outras imunodeficiências.",
+        "correta": false
+      }
+    ],
+    "gabarito": "A",
+    "resolucao_comentada": "A deficiência de ADA favorece acúmulo de desoxiadenosina e dATP, prejudicando sobrevivência linfocitária.",
+    "origem": "Complementar",
+    "referencia": "Aula 11, slide 13; ED 18",
+    "dificuldade": "superior",
+    "imagem": null,
+    "adaptada": false,
+    "referencia_complementar": "Conhecimento imunológico geral para ressalvas e aprofundamento; sem verificação bibliográfica externa nesta etapa.",
+    "revisao": "Revisão de coerência científica e estrutural; sem consulta bibliográfica externa independente."
+  },
+  {
+    "id": "COMP-018",
+    "tema": "Imunodeficiências",
+    "enunciado": "Criança com abscessos recorrentes apresenta fagócitos incapazes de gerar adequadamente espécies reativas de oxigênio. Qual defeito é provável?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Deficiência de CD40L.",
+        "justificativa": "Prejudica cooperação T-B e troca de classe.",
+        "correta": false
+      },
+      {
+        "letra": "B",
+        "texto": "Deficiência de RAG2.",
+        "justificativa": "Prejudica maturação T e B.",
+        "correta": false
+      },
+      {
+        "letra": "C",
+        "texto": "Defeito da NADPH oxidase, associado à doença granulomatosa crônica.",
+        "justificativa": "A explosão respiratória defeituosa compromete a morte microbiana.",
+        "correta": true
+      },
+      {
+        "letra": "D",
+        "texto": "Ausência de CCR5.",
+        "justificativa": "Afeta entrada de variantes do HIV, não explosão respiratória.",
+        "correta": false
+      },
+      {
+        "letra": "E",
+        "texto": "Aplasia tímica isolada.",
+        "justificativa": "Afeta maturação T, não diretamente a oxidase fagocítica.",
+        "correta": false
+      }
+    ],
+    "gabarito": "C",
+    "resolucao_comentada": "A explosão respiratória defeituosa compromete a morte microbiana.",
+    "origem": "Complementar",
+    "referencia": "Aula 11, slides 10–11; ED 19",
+    "dificuldade": "equivalente",
+    "imagem": null,
+    "adaptada": false,
+    "referencia_complementar": "Conhecimento imunológico geral para ressalvas e aprofundamento; sem verificação bibliográfica externa nesta etapa.",
+    "imagem_comentada": {
+      "arquivo": "assets/aula_11_p11.png",
+      "fonte": "Aula 11, página 11",
+      "exibir_apos_resposta": true
+    },
+    "revisao": "Revisão de coerência científica e estrutural; sem consulta bibliográfica externa independente."
+  },
+  {
+    "id": "COMP-019",
+    "tema": "Imunodeficiências",
+    "enunciado": "Lactente apresenta infecções bacterianas, pouca formação de pus e neutrofilia. Há deficiência de CD18. Qual mecanismo explica os achados?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Falha de produção de neutrófilos.",
+        "justificativa": "A neutrofilia indica presença de células no sangue.",
+        "correta": false
+      },
+      {
+        "letra": "B",
+        "texto": "Ausência de IgE.",
+        "justificativa": "Não explica defeito de migração.",
+        "correta": false
+      },
+      {
+        "letra": "C",
+        "texto": "Deficiência de RAG.",
+        "justificativa": "Afeta receptores de T e B.",
+        "correta": false
+      },
+      {
+        "letra": "D",
+        "texto": "Excesso de adesão firme ao endotélio.",
+        "justificativa": "O defeito reduz adesão firme.",
+        "correta": false
+      },
+      {
+        "letra": "E",
+        "texto": "Falha de integrinas β2 e migração leucocitária aos tecidos.",
+        "justificativa": "Neutrófilos permanecem na circulação e chegam pouco ao foco infeccioso.",
+        "correta": true
+      }
+    ],
+    "gabarito": "E",
+    "resolucao_comentada": "Neutrófilos permanecem na circulação e chegam pouco ao foco infeccioso.",
+    "origem": "Complementar",
+    "referencia": "Aula 11, slide 11; ED 19",
+    "dificuldade": "superior",
+    "imagem": null,
+    "adaptada": false,
+    "referencia_complementar": "Conhecimento imunológico geral para ressalvas e aprofundamento; sem verificação bibliográfica externa nesta etapa.",
+    "revisao": "Revisão de coerência científica e estrutural; sem consulta bibliográfica externa independente."
+  },
+  {
+    "id": "COMP-020",
+    "tema": "Imunodeficiências",
+    "enunciado": "Menino apresenta infecções bacterianas recorrentes após queda dos anticorpos maternos, com poucos B maduros. Qual mecanismo é compatível com agamaglobulinemia ligada ao X?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Defeito de seleção tímica isolado.",
+        "justificativa": "Afeta principalmente T.",
+        "correta": false
+      },
+      {
+        "letra": "B",
+        "texto": "Mutação de BTK com bloqueio da maturação de B.",
+        "justificativa": "A sinalização de BTK é necessária ao desenvolvimento de B.",
+        "correta": true
+      },
+      {
+        "letra": "C",
+        "texto": "Defeito de NADPH oxidase.",
+        "justificativa": "Afeta atividade microbicida dos fagócitos.",
+        "correta": false
+      },
+      {
+        "letra": "D",
+        "texto": "Excesso de produção de IgG.",
+        "justificativa": "Contradiz a deficiência de anticorpos.",
+        "correta": false
+      },
+      {
+        "letra": "E",
+        "texto": "Ausência exclusiva de células NK.",
+        "justificativa": "Não explica a redução de B maduros.",
+        "correta": false
+      }
+    ],
+    "gabarito": "B",
+    "resolucao_comentada": "A sinalização de BTK é necessária ao desenvolvimento de B.",
+    "origem": "Complementar",
+    "referencia": "Aula 11; ED 22",
+    "dificuldade": "equivalente",
+    "imagem": null,
+    "adaptada": false,
+    "referencia_complementar": "Conhecimento imunológico geral para ressalvas e aprofundamento; sem verificação bibliográfica externa nesta etapa.",
+    "revisao": "Revisão de coerência científica e estrutural; sem consulta bibliográfica externa independente."
+  }
+]

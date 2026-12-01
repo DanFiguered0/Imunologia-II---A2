@@ -1,0 +1,86 @@
+[
+  {
+    "id": "ANT-004",
+    "campo": "enunciado",
+    "anterior": "O transplante de células-tronco hematopoiéticas (TCTH) é uma abordagem terapêutica importante no tratamento de diversas condições, como imunodeficiências primárias graves. Após o transplante, novas células imunes são geradas. Considere um paciente com imunodeficiência primária que recebeu TCTH. Identifique a correta.",
+    "novo": "O transplante de células-tronco hematopoiéticas (TCTH) é uma abordagem terapêutica importante no tratamento de diversas condições, como imunodeficiências primárias graves. Após o transplante, o sistema imunológico do paciente é reconstituído, uma vez que as células-tronco transplantadas geram novas células imunes. Essa renovação levanta questões sobre a imunidade adquirida antes do procedimento. Considere um paciente com imunodeficiência primária que recebeu um transplante de células-tronco hematopoiéticas. Com base nos processos imunológicos relacionados ao TCTH, analise as alternativas a seguir e identifique a correta:"
+  },
+  {
+    "id": "ANT-003",
+    "campo": "C.texto",
+    "anterior": "É um tipo de imunodeficiência combinada grave, uma vez que podem estar alteradas tanto a imunidade humoral quanto celular.",
+    "novo": "Na forma completa, pode haver imunodeficiência combinada grave, uma vez que podem estar alteradas tanto a imunidade humoral quanto celular."
+  },
+  {
+    "id": "ANT-006",
+    "campo": "E.texto",
+    "anterior": "Os adjuvantes colocados nas vacinas de vírus atenuados auxiliam na ativação do sistema imune.",
+    "novo": "Os adjuvantes são indispensáveis em todas as vacinas de vírus atenuados para ativar o sistema imune."
+  },
+  {
+    "id": "ANT-006",
+    "campo": "E.justificativa",
+    "anterior": "Vacinas vivas geralmente fornecem estímulos inatos próprios; adjuvantes são especialmente importantes em plataformas não vivas.",
+    "novo": "Vacinas vivas atenuadas geralmente oferecem estímulos inatos próprios; adjuvantes não são indispensáveis em todas elas. A redação original era defensável em princípio, pois adjuvantes podem auxiliar a ativação imune."
+  },
+  {
+    "id": "ANT-005",
+    "campo": "E.texto",
+    "anterior": "Vacinas de vetores recombinantes combinam a segurança de vacinas inativadas com a eficácia de vacinas atenuadas, permitindo imunidade robusta com uma ou poucas doses.",
+    "novo": "Vacinas de vetores recombinantes não replicantes podem combinar um perfil de segurança favorável com indução de imunidade robusta, inclusive com uma ou poucas doses."
+  },
+  {
+    "id": "ANT-005",
+    "campo": "E.justificativa",
+    "anterior": "É a melhor alternativa no contexto de vetores não replicantes; segurança e eficácia variam por plataforma, não são equivalências universais.",
+    "novo": "O vetor entrega um gene antigênico, permitindo expressão intracelular, apresentação por MHC I e II e indução de respostas celulares e humorais. Segurança, eficácia e número de doses dependem da plataforma e do produto."
+  },
+  {
+    "id": "ANT-001",
+    "campo": "A.justificativa",
+    "anterior": "O esquema mostra IgE e mastócitos, não anticorpos contra antígenos celulares.",
+    "novo": "Tipo II envolve IgG ou IgM contra antígenos fixos em células ou matriz, com opsonização, complemento ou alteração funcional. A figura mostra IgE e mastócitos, próprios do tipo I."
+  },
+  {
+    "id": "ANT-001",
+    "campo": "C.justificativa",
+    "anterior": "Imunocomplexos depositados não são o mecanismo mostrado.",
+    "novo": "Tipo III envolve complexos de antígenos solúveis com anticorpos, deposição tecidual e recrutamento de neutrófilos pelo complemento. Não corresponde à ligação cruzada de IgE na figura."
+  },
+  {
+    "id": "COMP-009",
+    "campo": "A.justificativa",
+    "anterior": "Caracteriza tipo I.",
+    "novo": "IgE ligada ao FcεRI e degranulação caracterizam tipo I; na reação de Arthus, IgG preexistente forma complexos locais com antígeno e ativa complemento."
+  },
+  {
+    "id": "COMP-009",
+    "campo": "B.justificativa",
+    "anterior": "Caracteriza tipo II funcional.",
+    "novo": "Anticorpos contra receptores fixos, como o receptor de TSH, caracterizam tipo II funcional; Arthus depende de complexos locais de antígeno e anticorpo."
+  },
+  {
+    "id": "COMP-009",
+    "campo": "C.justificativa",
+    "anterior": "Caracteriza tipo IV.",
+    "novo": "Citotoxicidade por T CD8 é um mecanismo do tipo IV; Arthus depende de anticorpos e recrutamento inflamatório por complemento."
+  },
+  {
+    "id": "COMP-012",
+    "campo": "B.justificativa",
+    "anterior": "Inverte mecanismos humorais e celulares.",
+    "novo": "Graves é tipo II, anafilaxia é tipo I, PPD é tipo IV e doença do soro é tipo III: todas as posições estão invertidas."
+  },
+  {
+    "id": "COMP-012",
+    "campo": "C.justificativa",
+    "anterior": "PPD é IV e anafilaxia é I.",
+    "novo": "PPD é tipo IV, Graves é tipo II, anafilaxia é tipo I e doença do soro é tipo III; apenas Graves está na posição correta."
+  },
+  {
+    "id": "COMP-012",
+    "campo": "E.justificativa",
+    "anterior": "Nenhuma associação segue a ordem pedida.",
+    "novo": "Doença do soro é III, PPD é IV, Graves é II e anafilaxia é I; nenhuma posição corresponde à sequência I–IV."
+  }
+]

@@ -1,0 +1,487 @@
+[
+  {
+    "id": "COMP-031",
+    "tema": "Imunologia tumoral",
+    "enunciado": "Dois tumores apresentam infiltrados distintos: um rico em T CD8 efetores e outro rico em T reguladores. Qual interpretação é mais adequada?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Todo infiltrado garante prognóstico favorável.",
+        "justificativa": "O tipo e a função das células importam.",
+        "correta": false
+      },
+      {
+        "letra": "B",
+        "texto": "T reguladores sempre eliminam diretamente células tumorais.",
+        "justificativa": "Podem suprimir respostas efetoras.",
+        "correta": false
+      },
+      {
+        "letra": "C",
+        "texto": "T CD8 não reconhecem antígenos tumorais.",
+        "justificativa": "Podem reconhecer peptídeos tumorais em MHC I.",
+        "correta": false
+      },
+      {
+        "letra": "D",
+        "texto": "A qualidade do infiltrado influencia a imunovigilância e o prognóstico.",
+        "justificativa": "Efetores podem controlar tumor, enquanto populações supressoras podem limitar resposta.",
+        "correta": true
+      },
+      {
+        "letra": "E",
+        "texto": "A imunovigilância só ocorre após metástase.",
+        "justificativa": "Pode eliminar clones transformados precocemente.",
+        "correta": false
+      }
+    ],
+    "gabarito": "D",
+    "resolucao_comentada": "Efetores podem controlar tumor, enquanto populações supressoras podem limitar resposta.",
+    "origem": "Complementar",
+    "referencia": "Correção ED, slides 4–5; ED 3–4",
+    "dificuldade": "equivalente",
+    "imagem": null,
+    "adaptada": false,
+    "referencia_complementar": "Conhecimento imunológico geral para ressalvas e aprofundamento; sem verificação bibliográfica externa nesta etapa.",
+    "revisao": "Revisão de coerência científica e estrutural; sem consulta bibliográfica externa independente."
+  },
+  {
+    "id": "COMP-032",
+    "tema": "Imunologia tumoral",
+    "enunciado": "Uma célula dendrítica fagocita material tumoral e ativa T CD8 virgens. Qual mecanismo permite isso?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Apresentação cruzada de antígeno exógeno em MHC I com coestimulação.",
+        "justificativa": "APCs especializadas podem ativar CD8 contra antígenos capturados.",
+        "correta": true
+      },
+      {
+        "letra": "B",
+        "texto": "Apresentação exclusiva em MHC II a CD8.",
+        "justificativa": "CD8 reconhece tipicamente MHC I.",
+        "correta": false
+      },
+      {
+        "letra": "C",
+        "texto": "Ligação de IgE ao TCR.",
+        "justificativa": "TCR reconhece complexo peptídeo-MHC.",
+        "correta": false
+      },
+      {
+        "letra": "D",
+        "texto": "Reconhecimento de antígeno livre por CD8 sem APC.",
+        "justificativa": "T virgens precisam de apresentação e sinais adequados.",
+        "correta": false
+      },
+      {
+        "letra": "E",
+        "texto": "Ativação por ausência de MHC I na dendrítica.",
+        "justificativa": "Ausência de MHC I não permite apresentação a CD8.",
+        "correta": false
+      }
+    ],
+    "gabarito": "A",
+    "resolucao_comentada": "APCs especializadas podem ativar CD8 contra antígenos capturados.",
+    "origem": "Complementar",
+    "referencia": "Correção ED, slides 10–11; ED 6",
+    "dificuldade": "superior",
+    "imagem": null,
+    "adaptada": false,
+    "referencia_complementar": "Conhecimento imunológico geral para ressalvas e aprofundamento; sem verificação bibliográfica externa nesta etapa.",
+    "revisao": "Revisão de coerência científica e estrutural; sem consulta bibliográfica externa independente."
+  },
+  {
+    "id": "COMP-033",
+    "tema": "Imunologia tumoral",
+    "enunciado": "Um clone tumoral reduz expressão de MHC I. Qual consequência imunológica é mais provável?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Aumento obrigatório do reconhecimento por CD8.",
+        "justificativa": "Menos MHC I pode reduzir apresentação a CD8.",
+        "correta": false
+      },
+      {
+        "letra": "B",
+        "texto": "Inibição obrigatória de NK por ausência de MHC I.",
+        "justificativa": "A perda de ligantes inibitórios pode favorecer NK.",
+        "correta": false
+      },
+      {
+        "letra": "C",
+        "texto": "Escape de CD8, com possível aumento da suscetibilidade a NK.",
+        "justificativa": "NK integram sinais ativadores e inibitórios, incluindo reconhecimento de ausência de MHC I.",
+        "correta": true
+      },
+      {
+        "letra": "D",
+        "texto": "Ativação exclusiva de IgE contra o tumor.",
+        "justificativa": "Não decorre diretamente da redução de MHC I.",
+        "correta": false
+      },
+      {
+        "letra": "E",
+        "texto": "Perda de todos os mecanismos de evasão.",
+        "justificativa": "Outros mecanismos supressores podem persistir.",
+        "correta": false
+      }
+    ],
+    "gabarito": "C",
+    "resolucao_comentada": "NK integram sinais ativadores e inibitórios, incluindo reconhecimento de ausência de MHC I.",
+    "origem": "Complementar",
+    "referencia": "Correção ED, slides 7–9; ED 5–6",
+    "dificuldade": "superior",
+    "imagem": null,
+    "adaptada": false,
+    "referencia_complementar": "Conhecimento imunológico geral para ressalvas e aprofundamento; sem verificação bibliográfica externa nesta etapa.",
+    "imagem_comentada": {
+      "arquivo": "assets/aula_07-08-e-09_p31.png",
+      "fonte": "Aula 07-08-e-09, página 31",
+      "exibir_apos_resposta": true
+    },
+    "revisao": "Revisão de coerência científica e estrutural; sem consulta bibliográfica externa independente."
+  },
+  {
+    "id": "COMP-034",
+    "tema": "Imunologia tumoral",
+    "enunciado": "Um tumor expressa PD-L1 e reduz a função de T efetores. Qual efeito se busca com anticorpo bloqueador de PD-1?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Impedir toda apresentação de antígeno.",
+        "justificativa": "O objetivo é recuperar função efetora.",
+        "correta": false
+      },
+      {
+        "letra": "B",
+        "texto": "Aumentar sinalização inibitória de PD-1.",
+        "justificativa": "O bloqueio reduz essa sinalização.",
+        "correta": false
+      },
+      {
+        "letra": "C",
+        "texto": "Eliminar seletivamente todas as APCs.",
+        "justificativa": "Não é o mecanismo principal.",
+        "correta": false
+      },
+      {
+        "letra": "D",
+        "texto": "Substituir T por anticorpos anti-IgE.",
+        "justificativa": "Não há relação direta com alergia.",
+        "correta": false
+      },
+      {
+        "letra": "E",
+        "texto": "Interromper sinal inibitório e favorecer resposta antitumoral de T.",
+        "justificativa": "O bloqueio de checkpoint pode restaurar atividade efetora, embora não garanta resposta clínica.",
+        "correta": true
+      }
+    ],
+    "gabarito": "E",
+    "resolucao_comentada": "O bloqueio de checkpoint pode restaurar atividade efetora, embora não garanta resposta clínica.",
+    "origem": "Complementar",
+    "referencia": "ED 8; correção ED, imunoterapia",
+    "dificuldade": "equivalente",
+    "imagem": null,
+    "adaptada": false,
+    "referencia_complementar": "Conhecimento imunológico geral para ressalvas e aprofundamento; sem verificação bibliográfica externa nesta etapa.",
+    "imagem_comentada": {
+      "arquivo": "assets/aula_07-08-e-09_p48.png",
+      "fonte": "Aula 07-08-e-09, página 48",
+      "exibir_apos_resposta": true
+    },
+    "revisao": "Revisão de coerência científica e estrutural; sem consulta bibliográfica externa independente."
+  },
+  {
+    "id": "COMP-035",
+    "tema": "Imunologia tumoral",
+    "enunciado": "Um anticorpo terapêutico liga-se a antígeno de superfície tumoral e recruta NK. Qual mecanismo explica a morte da célula alvo?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Apresentação de IgG por MHC II à NK.",
+        "justificativa": "NK reconhece a região Fc por receptores específicos.",
+        "correta": false
+      },
+      {
+        "letra": "B",
+        "texto": "Citotoxicidade celular dependente de anticorpo via CD16.",
+        "justificativa": "CD16 reconhece Fc de IgG ligada ao alvo e promove degranulação de NK.",
+        "correta": true
+      },
+      {
+        "letra": "C",
+        "texto": "Produção de IgE pela NK.",
+        "justificativa": "NK não é plasmócito.",
+        "correta": false
+      },
+      {
+        "letra": "D",
+        "texto": "Bloqueio obrigatório de todos os receptores ativadores.",
+        "justificativa": "A ligação Fc pode ativar NK.",
+        "correta": false
+      },
+      {
+        "letra": "E",
+        "texto": "Recombinação de TCR na NK.",
+        "justificativa": "NK não depende de TCR rearranjado.",
+        "correta": false
+      }
+    ],
+    "gabarito": "B",
+    "resolucao_comentada": "CD16 reconhece Fc de IgG ligada ao alvo e promove degranulação de NK.",
+    "origem": "Complementar",
+    "referencia": "ED 9; correção ED, anticorpos antitumorais",
+    "dificuldade": "equivalente",
+    "imagem": null,
+    "adaptada": false,
+    "referencia_complementar": "Conhecimento imunológico geral para ressalvas e aprofundamento; sem verificação bibliográfica externa nesta etapa.",
+    "imagem_comentada": {
+      "arquivo": "assets/aula_07-08-e-09_p50.png",
+      "fonte": "Aula 07-08-e-09, página 50",
+      "exibir_apos_resposta": true
+    },
+    "revisao": "Revisão de coerência científica e estrutural; sem consulta bibliográfica externa independente."
+  },
+  {
+    "id": "COMP-036",
+    "tema": "Imunologia tumoral",
+    "enunciado": "Uma proteína expressa em células normais e em maior quantidade em um tumor é proposta como alvo terapêutico. Qual limitação deve ser considerada?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Todo antígeno tumoral é exclusivo de células malignas.",
+        "justificativa": "Há antígenos associados a tumores também presentes em tecidos normais.",
+        "correta": false
+      },
+      {
+        "letra": "B",
+        "texto": "A expressão normal garante ausência de toxicidade.",
+        "justificativa": "Pode haver reconhecimento de tecido saudável.",
+        "correta": false
+      },
+      {
+        "letra": "C",
+        "texto": "Marcadores tumorais são sempre suficientes para diagnóstico isolado.",
+        "justificativa": "Marcadores têm limitações de especificidade e sensibilidade.",
+        "correta": false
+      },
+      {
+        "letra": "D",
+        "texto": "A expressão compartilhada pode limitar seletividade e causar lesão de tecidos normais.",
+        "justificativa": "A escolha do alvo deve considerar distribuição e função em tecidos saudáveis.",
+        "correta": true
+      },
+      {
+        "letra": "E",
+        "texto": "Antígenos tumorais nunca podem ser reconhecidos por T.",
+        "justificativa": "Peptídeos tumorais podem ser apresentados por MHC.",
+        "correta": false
+      }
+    ],
+    "gabarito": "D",
+    "resolucao_comentada": "A escolha do alvo deve considerar distribuição e função em tecidos saudáveis.",
+    "origem": "Complementar",
+    "referencia": "Aulas 07–09, imunologia tumoral",
+    "dificuldade": "equivalente",
+    "imagem": null,
+    "adaptada": false,
+    "referencia_complementar": "Conhecimento imunológico geral para ressalvas e aprofundamento; sem verificação bibliográfica externa nesta etapa.",
+    "revisao": "Revisão de coerência científica e estrutural; sem consulta bibliográfica externa independente."
+  },
+  {
+    "id": "COMP-037",
+    "tema": "Transplantes",
+    "enunciado": "Após TCTH alogênico, paciente desenvolve lesões cutâneas, diarreia e alteração hepática. Qual mecanismo caracteriza doença do enxerto contra hospedeiro?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Linfócitos T do doador reconhecem aloantígenos do receptor.",
+        "justificativa": "Células imunocompetentes do enxerto atacam tecidos do hospedeiro.",
+        "correta": true
+      },
+      {
+        "letra": "B",
+        "texto": "Apenas anticorpos do receptor contra hemácias do doador.",
+        "justificativa": "Não explica o mecanismo clássico da DECH.",
+        "correta": false
+      },
+      {
+        "letra": "C",
+        "texto": "Linfócitos do receptor rejeitam exclusivamente o enxerto.",
+        "justificativa": "É a direção inversa da resposta na DECH.",
+        "correta": false
+      },
+      {
+        "letra": "D",
+        "texto": "IgE do receptor contra pólen.",
+        "justificativa": "É mecanismo alérgico não relacionado.",
+        "correta": false
+      },
+      {
+        "letra": "E",
+        "texto": "Ausência de reconhecimento alogênico em todo transplante.",
+        "justificativa": "Diferenças antigênicas podem desencadear resposta.",
+        "correta": false
+      }
+    ],
+    "gabarito": "A",
+    "resolucao_comentada": "Células imunocompetentes do enxerto atacam tecidos do hospedeiro.",
+    "origem": "Complementar",
+    "referencia": "Aulas 07–09, TCTH; ED 1",
+    "dificuldade": "equivalente",
+    "imagem": null,
+    "adaptada": false,
+    "referencia_complementar": "Conhecimento imunológico geral para ressalvas e aprofundamento; sem verificação bibliográfica externa nesta etapa.",
+    "imagem_comentada": {
+      "arquivo": "assets/aula_07-08-e-09_p16.png",
+      "fonte": "Aula 07-08-e-09, página 16",
+      "exibir_apos_resposta": true
+    },
+    "revisao": "Revisão de coerência científica e estrutural; sem consulta bibliográfica externa independente."
+  },
+  {
+    "id": "COMP-038",
+    "tema": "Transplantes",
+    "enunciado": "Em transplante alogênico, linfócitos T do receptor reconhecem moléculas HLA do doador. Qual interpretação é correta?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Compatibilidade ABO elimina toda possibilidade de rejeição.",
+        "justificativa": "HLA e outros aloantígenos também importam.",
+        "correta": false
+      },
+      {
+        "letra": "B",
+        "texto": "A resposta só ocorre por IgE.",
+        "justificativa": "Rejeição pode envolver T e anticorpos.",
+        "correta": false
+      },
+      {
+        "letra": "C",
+        "texto": "O reconhecimento alogênico pode ativar T e contribuir para rejeição.",
+        "justificativa": "Diferenças de HLA constituem estímulo importante para resposta do receptor.",
+        "correta": true
+      },
+      {
+        "letra": "D",
+        "texto": "A presença de HLA impede reconhecimento imunológico.",
+        "justificativa": "HLA participa da apresentação e do reconhecimento alogênico.",
+        "correta": false
+      },
+      {
+        "letra": "E",
+        "texto": "A rejeição é sempre DECH.",
+        "justificativa": "Na rejeição clássica, receptor ataca enxerto.",
+        "correta": false
+      }
+    ],
+    "gabarito": "C",
+    "resolucao_comentada": "Diferenças de HLA constituem estímulo importante para resposta do receptor.",
+    "origem": "Complementar",
+    "referencia": "Aulas 07–09, transplantes",
+    "dificuldade": "equivalente",
+    "imagem": null,
+    "adaptada": false,
+    "referencia_complementar": "Conhecimento imunológico geral para ressalvas e aprofundamento; sem verificação bibliográfica externa nesta etapa.",
+    "revisao": "Revisão de coerência científica e estrutural; sem consulta bibliográfica externa independente."
+  },
+  {
+    "id": "COMP-039",
+    "tema": "Transplantes",
+    "enunciado": "Um receptor do grupo A recebe concentrado de hemácias B incompatível. Qual mecanismo explica uma reação hemolítica aguda?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "IgE anti-B ligada a mastócitos como mecanismo principal.",
+        "justificativa": "A incompatibilidade ABO envolve anticorpos naturais, principalmente IgM.",
+        "correta": false
+      },
+      {
+        "letra": "B",
+        "texto": "Ausência de anticorpos anti-B no receptor A.",
+        "justificativa": "Indivíduos A normalmente possuem anti-B.",
+        "correta": false
+      },
+      {
+        "letra": "C",
+        "texto": "Ativação exclusiva de T CD8 contra hemácias.",
+        "justificativa": "Hemácias maduras não apresentam MHC I típico.",
+        "correta": false
+      },
+      {
+        "letra": "D",
+        "texto": "Produção de anti-B somente semanas depois.",
+        "justificativa": "Anticorpos anti-B podem estar preexistentes.",
+        "correta": false
+      },
+      {
+        "letra": "E",
+        "texto": "Ligação de anti-B às hemácias transfundidas e ativação do complemento.",
+        "justificativa": "Pode causar hemólise intravascular rápida.",
+        "correta": true
+      }
+    ],
+    "gabarito": "E",
+    "resolucao_comentada": "Pode causar hemólise intravascular rápida.",
+    "origem": "Complementar",
+    "referencia": "Aulas 07–09, slides 2–6",
+    "dificuldade": "consolidação",
+    "imagem": null,
+    "adaptada": false,
+    "referencia_complementar": "Conhecimento imunológico geral para ressalvas e aprofundamento; sem verificação bibliográfica externa nesta etapa.",
+    "imagem_comentada": {
+      "arquivo": "assets/aula_07-08-e-09_p5.png",
+      "fonte": "Aula 07-08-e-09, página 5",
+      "exibir_apos_resposta": true
+    },
+    "revisao": "Revisão de coerência científica e estrutural; sem consulta bibliográfica externa independente."
+  },
+  {
+    "id": "COMP-040",
+    "tema": "Transplantes",
+    "enunciado": "Gestante RhD negativa não sensibilizada recebe imunoglobulina anti-D após exposição a hemácias fetais RhD positivas. Qual objetivo imunológico?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Induzir memória materna anti-D.",
+        "justificativa": "A profilaxia visa evitar sensibilização.",
+        "correta": false
+      },
+      {
+        "letra": "B",
+        "texto": "Reduzir a sensibilização materna ao antígeno D por imunização passiva.",
+        "justificativa": "IgG anti-D administrada favorece remoção das hemácias fetais e reduz resposta ativa materna.",
+        "correta": true
+      },
+      {
+        "letra": "C",
+        "texto": "Estimular produção fetal de IgM anti-D.",
+        "justificativa": "O objetivo é prevenir resposta materna.",
+        "correta": false
+      },
+      {
+        "letra": "D",
+        "texto": "Eliminar o antígeno D do genoma fetal.",
+        "justificativa": "Anticorpos não modificam o genoma.",
+        "correta": false
+      },
+      {
+        "letra": "E",
+        "texto": "Tratar diretamente toda anemia fetal já estabelecida.",
+        "justificativa": "A profilaxia previne aloimunização, não reverte necessariamente doença instalada.",
+        "correta": false
+      }
+    ],
+    "gabarito": "B",
+    "resolucao_comentada": "IgG anti-D administrada favorece remoção das hemácias fetais e reduz resposta ativa materna.",
+    "origem": "Complementar",
+    "referencia": "Aulas 07–09, slides 7–9",
+    "dificuldade": "equivalente",
+    "imagem": null,
+    "adaptada": false,
+    "referencia_complementar": "Conhecimento imunológico geral para ressalvas e aprofundamento; sem verificação bibliográfica externa nesta etapa.",
+    "revisao": "Revisão de coerência científica e estrutural; sem consulta bibliográfica externa independente."
+  }
+]

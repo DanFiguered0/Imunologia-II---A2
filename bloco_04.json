@@ -1,0 +1,467 @@
+[
+  {
+    "id": "COMP-021",
+    "tema": "Imunodeficiências",
+    "enunciado": "Paciente com deficiência grave de produção de anticorpos recebe imunoglobulina humana periódica. Qual efeito é esperado?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Correção permanente de toda mutação germinativa.",
+        "justificativa": "Reposição não altera o genoma.",
+        "correta": false
+      },
+      {
+        "letra": "B",
+        "texto": "Geração obrigatória de memória B própria.",
+        "justificativa": "Anticorpos transferidos conferem proteção passiva.",
+        "correta": false
+      },
+      {
+        "letra": "C",
+        "texto": "Restauração direta de maturação tímica.",
+        "justificativa": "Imunoglobulina não reconstrói o timo.",
+        "correta": false
+      },
+      {
+        "letra": "D",
+        "texto": "Fornecimento temporário de anticorpos protetores.",
+        "justificativa": "A reposição melhora proteção humoral enquanto os anticorpos persistem.",
+        "correta": true
+      },
+      {
+        "letra": "E",
+        "texto": "Eliminação de toda necessidade de acompanhamento.",
+        "justificativa": "A deficiência subjacente persiste.",
+        "correta": false
+      }
+    ],
+    "gabarito": "D",
+    "resolucao_comentada": "A reposição melhora proteção humoral enquanto os anticorpos persistem.",
+    "origem": "Complementar",
+    "referencia": "Aula 11; ED 23",
+    "dificuldade": "equivalente",
+    "imagem": null,
+    "adaptada": false,
+    "referencia_complementar": "Conhecimento imunológico geral para ressalvas e aprofundamento; sem verificação bibliográfica externa nesta etapa.",
+    "revisao": "Revisão de coerência científica e estrutural; sem consulta bibliográfica externa independente."
+  },
+  {
+    "id": "COMP-022",
+    "tema": "Imunobiológicos e vacinas",
+    "enunciado": "Recém-nascido recebe IgG pela placenta e IgA secretora pelo leite materno. Qual classificação e função são corretas?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Imunidade passiva natural; IgG sistêmica e IgA predominantemente mucosa.",
+        "justificativa": "Anticorpos maternos são transferidos sem exigir resposta própria do lactente.",
+        "correta": true
+      },
+      {
+        "letra": "B",
+        "texto": "Imunidade ativa natural com memória própria obrigatória.",
+        "justificativa": "Transferência de anticorpos não gera necessariamente memória.",
+        "correta": false
+      },
+      {
+        "letra": "C",
+        "texto": "Imunidade passiva artificial por vacinação.",
+        "justificativa": "Não há intervenção vacinal.",
+        "correta": false
+      },
+      {
+        "letra": "D",
+        "texto": "IgA placentária e IgG exclusivamente intestinal.",
+        "justificativa": "Inverte as principais vias de transferência.",
+        "correta": false
+      },
+      {
+        "letra": "E",
+        "texto": "Imunidade ativa artificial por soroterapia.",
+        "justificativa": "Soroterapia é passiva artificial.",
+        "correta": false
+      }
+    ],
+    "gabarito": "A",
+    "resolucao_comentada": "Anticorpos maternos são transferidos sem exigir resposta própria do lactente.",
+    "origem": "Complementar",
+    "referencia": "Aula 12, slide 2; ED 27",
+    "dificuldade": "consolidação",
+    "imagem": null,
+    "adaptada": false,
+    "referencia_complementar": "Conhecimento imunológico geral para ressalvas e aprofundamento; sem verificação bibliográfica externa nesta etapa.",
+    "revisao": "Revisão de coerência científica e estrutural; sem consulta bibliográfica externa independente."
+  },
+  {
+    "id": "COMP-023",
+    "tema": "Imunobiológicos e vacinas",
+    "enunciado": "Uma vacina viva atenuada e uma inativada contêm antígenos do mesmo vírus. Qual diferença é mais provável?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "A inativada replica-se mais intensamente.",
+        "justificativa": "Microrganismos inativados não se replicam.",
+        "correta": false
+      },
+      {
+        "letra": "B",
+        "texto": "A atenuada não induz anticorpos.",
+        "justificativa": "Pode induzir resposta humoral e celular.",
+        "correta": false
+      },
+      {
+        "letra": "C",
+        "texto": "A atenuada pode mimetizar infecção e induzir resposta celular robusta, mas requer cautela em imunodeficientes.",
+        "justificativa": "Replicação limitada favorece apresentação antigênica e também implica risco em imunossuprimidos.",
+        "correta": true
+      },
+      {
+        "letra": "D",
+        "texto": "A inativada sempre gera imunidade vitalícia com uma dose.",
+        "justificativa": "Reforços podem ser necessários.",
+        "correta": false
+      },
+      {
+        "letra": "E",
+        "texto": "Ambas são necessariamente contraindicadas em imunodeficientes.",
+        "justificativa": "Vacinas não vivas geralmente podem ser utilizadas, conforme indicação.",
+        "correta": false
+      }
+    ],
+    "gabarito": "C",
+    "resolucao_comentada": "Replicação limitada favorece apresentação antigênica e também implica risco em imunossuprimidos.",
+    "origem": "Complementar",
+    "referencia": "Aula 12; ED 29",
+    "dificuldade": "equivalente",
+    "imagem": null,
+    "adaptada": false,
+    "referencia_complementar": "Conhecimento imunológico geral para ressalvas e aprofundamento; sem verificação bibliográfica externa nesta etapa.",
+    "revisao": "Revisão de coerência científica e estrutural; sem consulta bibliográfica externa independente."
+  },
+  {
+    "id": "COMP-024",
+    "tema": "Imunobiológicos e vacinas",
+    "enunciado": "Um vetor adenoviral não replicante entrega um gene de antígeno viral. Qual processo permite indução de LTCD8+?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "O vetor fornece apenas anticorpos prontos.",
+        "justificativa": "O vetor entrega material genético, não anticorpos.",
+        "correta": false
+      },
+      {
+        "letra": "B",
+        "texto": "O antígeno é apresentado exclusivamente por MHC II.",
+        "justificativa": "Antígeno sintetizado intracelularmente pode acessar MHC I.",
+        "correta": false
+      },
+      {
+        "letra": "C",
+        "texto": "O DNA do vetor é traduzido diretamente sem RNA.",
+        "justificativa": "A expressão envolve transcrição e tradução.",
+        "correta": false
+      },
+      {
+        "letra": "D",
+        "texto": "A resposta depende de replicação completa do patógeno alvo.",
+        "justificativa": "O antígeno pode ser produzido sem replicação do patógeno.",
+        "correta": false
+      },
+      {
+        "letra": "E",
+        "texto": "Expressão intracelular do antígeno e apresentação de peptídeos por MHC I.",
+        "justificativa": "Permite reconhecimento por T CD8, além de outras vias de resposta.",
+        "correta": true
+      }
+    ],
+    "gabarito": "E",
+    "resolucao_comentada": "Permite reconhecimento por T CD8, além de outras vias de resposta.",
+    "origem": "Complementar",
+    "referencia": "Aula 12; ED 30",
+    "dificuldade": "superior",
+    "imagem": null,
+    "adaptada": false,
+    "referencia_complementar": "Conhecimento imunológico geral para ressalvas e aprofundamento; sem verificação bibliográfica externa nesta etapa.",
+    "revisao": "Revisão de coerência científica e estrutural; sem consulta bibliográfica externa independente."
+  },
+  {
+    "id": "COMP-025",
+    "tema": "Imunobiológicos e vacinas",
+    "enunciado": "Uma vacina contra tétano contém toxina bacteriana modificada para perder toxicidade. Qual resposta protetora se pretende induzir?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Citotoxicidade contra todas as células musculares.",
+        "justificativa": "O alvo é a toxina, não músculo.",
+        "correta": false
+      },
+      {
+        "letra": "B",
+        "texto": "Anticorpos neutralizantes contra a toxina.",
+        "justificativa": "O toxoide preserva epítopos capazes de induzir anticorpos neutralizantes.",
+        "correta": true
+      },
+      {
+        "letra": "C",
+        "texto": "Imunidade passiva por IgG pronta.",
+        "justificativa": "A vacina induz resposta ativa.",
+        "correta": false
+      },
+      {
+        "letra": "D",
+        "texto": "Ativação exclusiva de complemento contra cápsula bacteriana.",
+        "justificativa": "O antígeno é toxina, não cápsula.",
+        "correta": false
+      },
+      {
+        "letra": "E",
+        "texto": "Infecção controlada por bactéria viva.",
+        "justificativa": "Toxoide não é microrganismo vivo.",
+        "correta": false
+      }
+    ],
+    "gabarito": "B",
+    "resolucao_comentada": "O toxoide preserva epítopos capazes de induzir anticorpos neutralizantes.",
+    "origem": "Complementar",
+    "referencia": "Aula 12; ED 30",
+    "dificuldade": "consolidação",
+    "imagem": null,
+    "adaptada": false,
+    "referencia_complementar": "Conhecimento imunológico geral para ressalvas e aprofundamento; sem verificação bibliográfica externa nesta etapa.",
+    "revisao": "Revisão de coerência científica e estrutural; sem consulta bibliográfica externa independente."
+  },
+  {
+    "id": "COMP-026",
+    "tema": "Imunobiológicos e vacinas",
+    "enunciado": "Uma vacina polissacarídica é conjugada a uma proteína carreadora para melhorar a resposta em lactentes. Qual mecanismo explica a vantagem?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "A proteína impede toda apresentação antigênica.",
+        "justificativa": "A conjugação favorece apresentação de peptídeos.",
+        "correta": false
+      },
+      {
+        "letra": "B",
+        "texto": "O polissacarídeo passa a ser apresentado diretamente como peptídeo por MHC II.",
+        "justificativa": "MHC II apresenta peptídeos da proteína carreadora.",
+        "correta": false
+      },
+      {
+        "letra": "C",
+        "texto": "A conjugação elimina a necessidade de linfócitos B.",
+        "justificativa": "B específicos continuam necessários.",
+        "correta": false
+      },
+      {
+        "letra": "D",
+        "texto": "B específicos internalizam o conjugado e apresentam peptídeos da proteína a T auxiliares.",
+        "justificativa": "A cooperação T-B favorece troca de classe e memória.",
+        "correta": true
+      },
+      {
+        "letra": "E",
+        "texto": "A vacina fornece anticorpos prontos contra a cápsula.",
+        "justificativa": "É imunização ativa.",
+        "correta": false
+      }
+    ],
+    "gabarito": "D",
+    "resolucao_comentada": "A cooperação T-B favorece troca de classe e memória.",
+    "origem": "Complementar",
+    "referencia": "Aula 12; ED 30",
+    "dificuldade": "superior",
+    "imagem": null,
+    "adaptada": false,
+    "referencia_complementar": "Conhecimento imunológico geral para ressalvas e aprofundamento; sem verificação bibliográfica externa nesta etapa.",
+    "revisao": "Revisão de coerência científica e estrutural; sem consulta bibliográfica externa independente."
+  },
+  {
+    "id": "COMP-027",
+    "tema": "Imunobiológicos e vacinas",
+    "enunciado": "Após administração de vacina de RNA mensageiro, como o antígeno é produzido?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "O RNA é traduzido por ribossomos celulares, produzindo antígeno.",
+        "justificativa": "O mRNA entregue ao citoplasma serve de molde para tradução.",
+        "correta": true
+      },
+      {
+        "letra": "B",
+        "texto": "O RNA precisa integrar-se ao DNA cromossômico.",
+        "justificativa": "Integração não é necessária ao mecanismo.",
+        "correta": false
+      },
+      {
+        "letra": "C",
+        "texto": "O RNA atua como anticorpo neutralizante.",
+        "justificativa": "RNA é ácido nucleico, não imunoglobulina.",
+        "correta": false
+      },
+      {
+        "letra": "D",
+        "texto": "O antígeno só surge após replicação de vírus vivo completo.",
+        "justificativa": "A expressão de um gene antigênico é suficiente.",
+        "correta": false
+      },
+      {
+        "letra": "E",
+        "texto": "A tradução ocorre exclusivamente no núcleo.",
+        "justificativa": "Ribossomos traduzem mRNA no citoplasma.",
+        "correta": false
+      }
+    ],
+    "gabarito": "A",
+    "resolucao_comentada": "O mRNA entregue ao citoplasma serve de molde para tradução.",
+    "origem": "Complementar",
+    "referencia": "Aula 12; ED 30",
+    "dificuldade": "equivalente",
+    "imagem": null,
+    "adaptada": false,
+    "referencia_complementar": "Conhecimento imunológico geral para ressalvas e aprofundamento; sem verificação bibliográfica externa nesta etapa.",
+    "revisao": "Revisão de coerência científica e estrutural; sem consulta bibliográfica externa independente."
+  },
+  {
+    "id": "COMP-028",
+    "tema": "Imunobiológicos e vacinas",
+    "enunciado": "Uma vacina de subunidade apresenta baixa imunogenicidade sem adjuvante. Qual efeito do adjuvante favorece a resposta?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Substituição do antígeno por anticorpos prontos.",
+        "justificativa": "Adjuvante não fornece especificidade antigênica passiva.",
+        "correta": false
+      },
+      {
+        "letra": "B",
+        "texto": "Bloqueio da maturação de células dendríticas.",
+        "justificativa": "Isso tenderia a reduzir ativação adaptativa.",
+        "correta": false
+      },
+      {
+        "letra": "C",
+        "texto": "Estímulo da imunidade inata e melhora da apresentação e coestimulação.",
+        "justificativa": "Adjuvantes favorecem sinais necessários à resposta adaptativa.",
+        "correta": true
+      },
+      {
+        "letra": "D",
+        "texto": "Eliminação de toda reação inflamatória local.",
+        "justificativa": "Ativação inata pode causar reatogenicidade.",
+        "correta": false
+      },
+      {
+        "letra": "E",
+        "texto": "Indução de tolerância obrigatória ao antígeno.",
+        "justificativa": "O objetivo vacinal é promover resposta protetora.",
+        "correta": false
+      }
+    ],
+    "gabarito": "C",
+    "resolucao_comentada": "Adjuvantes favorecem sinais necessários à resposta adaptativa.",
+    "origem": "Complementar",
+    "referencia": "Aula 12; ED 31",
+    "dificuldade": "equivalente",
+    "imagem": null,
+    "adaptada": false,
+    "referencia_complementar": "Conhecimento imunológico geral para ressalvas e aprofundamento; sem verificação bibliográfica externa nesta etapa.",
+    "revisao": "Revisão de coerência científica e estrutural; sem consulta bibliográfica externa independente."
+  },
+  {
+    "id": "COMP-029",
+    "tema": "Imunobiológicos e vacinas",
+    "enunciado": "Um transplantado recebe basiliximabe para reduzir ativação linfocitária. Qual alvo explica o efeito?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "CD20 em linfócitos B.",
+        "justificativa": "É alvo de outros anticorpos, como rituximabe.",
+        "correta": false
+      },
+      {
+        "letra": "B",
+        "texto": "TNF solúvel exclusivamente.",
+        "justificativa": "Basiliximabe não é anti-TNF.",
+        "correta": false
+      },
+      {
+        "letra": "C",
+        "texto": "PD-1 para intensificar resposta antitumoral.",
+        "justificativa": "Esse bloqueio tem finalidade diferente.",
+        "correta": false
+      },
+      {
+        "letra": "D",
+        "texto": "MHC I para eliminar todas as células nucleadas.",
+        "justificativa": "Não é o alvo do fármaco.",
+        "correta": false
+      },
+      {
+        "letra": "E",
+        "texto": "CD25, cadeia alfa do receptor de IL-2.",
+        "justificativa": "O bloqueio reduz sinalização de IL-2 em T ativados e sua expansão.",
+        "correta": true
+      }
+    ],
+    "gabarito": "E",
+    "resolucao_comentada": "O bloqueio reduz sinalização de IL-2 em T ativados e sua expansão.",
+    "origem": "Complementar",
+    "referencia": "Aula 12, slides 7–9; ED 32",
+    "dificuldade": "equivalente",
+    "imagem": null,
+    "adaptada": false,
+    "referencia_complementar": "Conhecimento imunológico geral para ressalvas e aprofundamento; sem verificação bibliográfica externa nesta etapa.",
+    "imagem_comentada": {
+      "arquivo": "assets/aula_12_p5.png",
+      "fonte": "Aula 12, página 5",
+      "exibir_apos_resposta": true
+    },
+    "revisao": "Revisão de coerência científica e estrutural; sem consulta bibliográfica externa independente."
+  },
+  {
+    "id": "COMP-030",
+    "tema": "Imunologia tumoral",
+    "enunciado": "Uma população tumoral mantém proliferação apesar de sinais antiproliferativos e resiste à apoptose. Qual interpretação é correta?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Essas alterações demonstram necessariamente ausência de malignidade.",
+        "justificativa": "São características associadas à transformação tumoral.",
+        "correta": false
+      },
+      {
+        "letra": "B",
+        "texto": "Evasão de supressores de crescimento e resistência à morte celular favorecem expansão clonal.",
+        "justificativa": "São duas características marcantes de tumores.",
+        "correta": true
+      },
+      {
+        "letra": "C",
+        "texto": "A resistência à apoptose impede a expansão tumoral.",
+        "justificativa": "Ao contrário, favorece sobrevivência.",
+        "correta": false
+      },
+      {
+        "letra": "D",
+        "texto": "A angiogênese torna-se impossível em células transformadas.",
+        "justificativa": "Tumores podem induzir angiogênese.",
+        "correta": false
+      },
+      {
+        "letra": "E",
+        "texto": "Imortalidade replicativa significa incapacidade de divisão.",
+        "justificativa": "Significa capacidade de manter divisões prolongadas.",
+        "correta": false
+      }
+    ],
+    "gabarito": "B",
+    "resolucao_comentada": "São duas características marcantes de tumores.",
+    "origem": "Complementar",
+    "referencia": "Correção ED, slides 2–3; ED 2",
+    "dificuldade": "consolidação",
+    "imagem": null,
+    "adaptada": false,
+    "referencia_complementar": "Conhecimento imunológico geral para ressalvas e aprofundamento; sem verificação bibliográfica externa nesta etapa.",
+    "revisao": "Revisão de coerência científica e estrutural; sem consulta bibliográfica externa independente."
+  }
+]

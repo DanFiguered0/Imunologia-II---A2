@@ -1,0 +1,482 @@
+[
+  {
+    "id": "COMP-001",
+    "tema": "Hipersensibilidades",
+    "enunciado": "Uma paciente sensibilizada a ácaros apresenta aumento de IgE específica. Qual sinal favorece a troca de classe nos linfócitos B?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "IFN-γ e ativação de macrófagos.",
+        "justificativa": "IFN-γ caracteriza resposta Th1, não a troca para IgE.",
+        "correta": false
+      },
+      {
+        "letra": "B",
+        "texto": "IL-17 e recrutamento neutrofílico.",
+        "justificativa": "IL-17 favorece inflamação neutrofílica.",
+        "correta": false
+      },
+      {
+        "letra": "C",
+        "texto": "IL-2 sem interação T-B.",
+        "justificativa": "IL-2 promove expansão T, mas não substitui os sinais de troca de classe.",
+        "correta": false
+      },
+      {
+        "letra": "D",
+        "texto": "IL-4 e interação CD40–CD40L.",
+        "justificativa": "Esses sinais de auxílio T induzem recombinação de classe para IgE.",
+        "correta": true
+      },
+      {
+        "letra": "E",
+        "texto": "IL-5 e ligação de IgM ao mastócito.",
+        "justificativa": "IL-5 favorece eosinófilos; IgM não sensibiliza FcεRI.",
+        "correta": false
+      }
+    ],
+    "gabarito": "D",
+    "resolucao_comentada": "Esses sinais de auxílio T induzem recombinação de classe para IgE.",
+    "origem": "Complementar",
+    "referencia": "Aula 10; ED 12",
+    "dificuldade": "equivalente",
+    "imagem": null,
+    "adaptada": false,
+    "referencia_complementar": "Conhecimento imunológico geral para ressalvas e aprofundamento; sem verificação bibliográfica externa nesta etapa.",
+    "revisao": "Revisão de coerência científica e estrutural; sem consulta bibliográfica externa independente."
+  },
+  {
+    "id": "COMP-002",
+    "tema": "Hipersensibilidades",
+    "enunciado": "Após reexposição ao pólen, uma paciente apresenta prurido em minutos. Qual evento inicia a ativação do mastócito sensibilizado?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Ligação cruzada de IgE associada ao FcεRI pelo alérgeno.",
+        "justificativa": "A agregação dos receptores desencadeia sinalização e degranulação.",
+        "correta": true
+      },
+      {
+        "letra": "B",
+        "texto": "Ligação de IgG ao MHC II.",
+        "justificativa": "MHC II apresenta peptídeos a T CD4, não é receptor de IgG.",
+        "correta": false
+      },
+      {
+        "letra": "C",
+        "texto": "Deposição de complexos IgM no endotélio.",
+        "justificativa": "Esse mecanismo remete a complemento e hipersensibilidade III.",
+        "correta": false
+      },
+      {
+        "letra": "D",
+        "texto": "Reconhecimento de peptídeo por TCR do mastócito.",
+        "justificativa": "Mastócitos não possuem TCR funcional típico de linfócitos T.",
+        "correta": false
+      },
+      {
+        "letra": "E",
+        "texto": "Ativação de CD8 por IgE livre.",
+        "justificativa": "CD8 reconhece peptídeo-MHC I, não IgE livre.",
+        "correta": false
+      }
+    ],
+    "gabarito": "A",
+    "resolucao_comentada": "A agregação dos receptores desencadeia sinalização e degranulação.",
+    "origem": "Complementar",
+    "referencia": "Aula 10; ED 12",
+    "dificuldade": "consolidação",
+    "imagem": null,
+    "adaptada": false,
+    "referencia_complementar": "Conhecimento imunológico geral para ressalvas e aprofundamento; sem verificação bibliográfica externa nesta etapa.",
+    "revisao": "Revisão de coerência científica e estrutural; sem consulta bibliográfica externa independente."
+  },
+  {
+    "id": "COMP-003",
+    "tema": "Hipersensibilidades",
+    "enunciado": "Em uma reação alérgica, o edema aparece rapidamente e a broncoconstrição persiste. Qual associação entre mediador e origem é correta?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Histamina sintetizada exclusivamente horas depois.",
+        "justificativa": "Histamina já está armazenada em grânulos.",
+        "correta": false
+      },
+      {
+        "letra": "B",
+        "texto": "Leucotrienos armazenados previamente nos grânulos.",
+        "justificativa": "São sintetizados após ativação a partir de lipídios de membrana.",
+        "correta": false
+      },
+      {
+        "letra": "C",
+        "texto": "Histamina pré-formada e leucotrienos sintetizados após ativação.",
+        "justificativa": "Histamina aumenta permeabilidade; leucotrienos sustentam broncoconstrição.",
+        "correta": true
+      },
+      {
+        "letra": "D",
+        "texto": "IL-5 pré-formada como único mediador vasoativo.",
+        "justificativa": "IL-5 atua principalmente em eosinófilos.",
+        "correta": false
+      },
+      {
+        "letra": "E",
+        "texto": "IgE liberada como enzima proteolítica granular.",
+        "justificativa": "IgE é anticorpo produzido por plasmócitos.",
+        "correta": false
+      }
+    ],
+    "gabarito": "C",
+    "resolucao_comentada": "Histamina aumenta permeabilidade; leucotrienos sustentam broncoconstrição.",
+    "origem": "Complementar",
+    "referencia": "Aula 10; ED 13–14",
+    "dificuldade": "equivalente",
+    "imagem": null,
+    "adaptada": false,
+    "referencia_complementar": "Conhecimento imunológico geral para ressalvas e aprofundamento; sem verificação bibliográfica externa nesta etapa.",
+    "imagem_comentada": {
+      "arquivo": "assets/aula_10_p30.png",
+      "fonte": "Aula 10, página 30",
+      "exibir_apos_resposta": true
+    },
+    "revisao": "Revisão de coerência científica e estrutural; sem consulta bibliográfica externa independente."
+  },
+  {
+    "id": "COMP-004",
+    "tema": "Hipersensibilidades",
+    "enunciado": "Oito horas após exposição cutânea a alérgeno, uma paciente apresenta infiltrado eosinofílico. Qual mecanismo explica essa fase?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Ausência de ativação mastocitária inicial.",
+        "justificativa": "A fase tardia pode decorrer da ativação inicial.",
+        "correta": false
+      },
+      {
+        "letra": "B",
+        "texto": "Deposição obrigatória de IgG circulante.",
+        "justificativa": "Imunocomplexos caracterizam tipo III, não são necessários aqui.",
+        "correta": false
+      },
+      {
+        "letra": "C",
+        "texto": "Lise por complemento como evento exclusivo.",
+        "justificativa": "O infiltrado decorre de mediadores e recrutamento celular.",
+        "correta": false
+      },
+      {
+        "letra": "D",
+        "texto": "Conversão da reação em hipersensibilidade IV.",
+        "justificativa": "A fase tardia continua pertencendo à reação tipo I.",
+        "correta": false
+      },
+      {
+        "letra": "E",
+        "texto": "Citocinas e quimiocinas recrutam eosinófilos e outras células inflamatórias.",
+        "justificativa": "IL-5 e sinais quimiotáticos sustentam inflamação tardia.",
+        "correta": true
+      }
+    ],
+    "gabarito": "E",
+    "resolucao_comentada": "IL-5 e sinais quimiotáticos sustentam inflamação tardia.",
+    "origem": "Complementar",
+    "referencia": "Aula 10; ED 14–15",
+    "dificuldade": "equivalente",
+    "imagem": null,
+    "adaptada": false,
+    "referencia_complementar": "Conhecimento imunológico geral para ressalvas e aprofundamento; sem verificação bibliográfica externa nesta etapa.",
+    "imagem_comentada": {
+      "arquivo": "assets/aula_10_p33.png",
+      "fonte": "Aula 10, página 33",
+      "exibir_apos_resposta": true
+    },
+    "revisao": "Revisão de coerência científica e estrutural; sem consulta bibliográfica externa independente."
+  },
+  {
+    "id": "COMP-005",
+    "tema": "Hipersensibilidades",
+    "enunciado": "Uma paciente com alergia alimentar apresenta hipotensão e edema laríngeo poucos minutos após ingestão. Qual mecanismo explica a queda da pressão?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Vasoconstrição sistêmica e aumento da volemia.",
+        "justificativa": "Esses efeitos tenderiam a elevar a pressão.",
+        "correta": false
+      },
+      {
+        "letra": "B",
+        "texto": "Vasodilatação e aumento da permeabilidade vascular por mediadores mastocitários.",
+        "justificativa": "Reduzem resistência vascular e volume circulante efetivo.",
+        "correta": true
+      },
+      {
+        "letra": "C",
+        "texto": "Destruição de hemácias por IgM como mecanismo central.",
+        "justificativa": "Hemólise não explica a reação imediata alérgica.",
+        "correta": false
+      },
+      {
+        "letra": "D",
+        "texto": "Fibrose vascular induzida por Th17 em minutos.",
+        "justificativa": "Fibrose é processo crônico.",
+        "correta": false
+      },
+      {
+        "letra": "E",
+        "texto": "Bloqueio de receptores de acetilcolina por IgG.",
+        "justificativa": "Esse mecanismo é associado à miastenia, não à anafilaxia.",
+        "correta": false
+      }
+    ],
+    "gabarito": "B",
+    "resolucao_comentada": "Reduzem resistência vascular e volume circulante efetivo.",
+    "origem": "Complementar",
+    "referencia": "Aula 10; ED 16",
+    "dificuldade": "equivalente",
+    "imagem": null,
+    "adaptada": false,
+    "referencia_complementar": "Conhecimento imunológico geral para ressalvas e aprofundamento; sem verificação bibliográfica externa nesta etapa.",
+    "revisao": "Revisão de coerência científica e estrutural; sem consulta bibliográfica externa independente."
+  },
+  {
+    "id": "COMP-006",
+    "tema": "Hipersensibilidades",
+    "enunciado": "Em paciente com asma alérgica, qual achado diferencia remodelamento crônico de broncoespasmo imediato?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Contração transitória de músculo liso.",
+        "justificativa": "É manifestação aguda reversível.",
+        "correta": false
+      },
+      {
+        "letra": "B",
+        "texto": "Liberação imediata de histamina.",
+        "justificativa": "É evento inicial, não alteração estrutural.",
+        "correta": false
+      },
+      {
+        "letra": "C",
+        "texto": "Agregação de FcεRI.",
+        "justificativa": "É sinal de ativação mastocitária.",
+        "correta": false
+      },
+      {
+        "letra": "D",
+        "texto": "Fibrose subepitelial e aumento da massa de músculo liso.",
+        "justificativa": "São alterações estruturais decorrentes de inflamação persistente.",
+        "correta": true
+      },
+      {
+        "letra": "E",
+        "texto": "Ligação transitória do alérgeno à IgE.",
+        "justificativa": "É evento de reconhecimento, não remodelamento.",
+        "correta": false
+      }
+    ],
+    "gabarito": "D",
+    "resolucao_comentada": "São alterações estruturais decorrentes de inflamação persistente.",
+    "origem": "Complementar",
+    "referencia": "Aula 10; ED 15",
+    "dificuldade": "equivalente",
+    "imagem": null,
+    "adaptada": false,
+    "referencia_complementar": "Conhecimento imunológico geral para ressalvas e aprofundamento; sem verificação bibliográfica externa nesta etapa.",
+    "revisao": "Revisão de coerência científica e estrutural; sem consulta bibliográfica externa independente."
+  },
+  {
+    "id": "COMP-007",
+    "tema": "Hipersensibilidades",
+    "enunciado": "Uma paciente apresenta hipertireoidismo por anticorpos que estimulam o receptor de TSH. Qual classificação é correta?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Tipo II por alteração funcional de receptor.",
+        "justificativa": "IgG pode estimular receptor sem necessariamente destruir a célula.",
+        "correta": true
+      },
+      {
+        "letra": "B",
+        "texto": "Tipo I por IgE contra TSH.",
+        "justificativa": "IgE e mastócitos não explicam estímulo do receptor.",
+        "correta": false
+      },
+      {
+        "letra": "C",
+        "texto": "Tipo III por deposição de complexos circulantes.",
+        "justificativa": "O alvo é receptor fixo na célula.",
+        "correta": false
+      },
+      {
+        "letra": "D",
+        "texto": "Tipo IV por citotoxicidade exclusiva de CD8.",
+        "justificativa": "O mecanismo descrito é mediado por anticorpos.",
+        "correta": false
+      },
+      {
+        "letra": "E",
+        "texto": "Tipo II exclusivamente por lise celular.",
+        "justificativa": "Tipo II também inclui alteração funcional sem lise.",
+        "correta": false
+      }
+    ],
+    "gabarito": "A",
+    "resolucao_comentada": "IgG pode estimular receptor sem necessariamente destruir a célula.",
+    "origem": "Complementar",
+    "referencia": "Aula 10, slides 8–9; ED 10",
+    "dificuldade": "equivalente",
+    "imagem": null,
+    "adaptada": false,
+    "referencia_complementar": "Conhecimento imunológico geral para ressalvas e aprofundamento; sem verificação bibliográfica externa nesta etapa.",
+    "imagem_comentada": {
+      "arquivo": "assets/aula_10_p9.png",
+      "fonte": "Aula 10, página 9",
+      "exibir_apos_resposta": true
+    },
+    "revisao": "Revisão de coerência científica e estrutural; sem consulta bibliográfica externa independente."
+  },
+  {
+    "id": "COMP-008",
+    "tema": "Hipersensibilidades",
+    "enunciado": "Após exposição a fármaco, anticorpos ligam-se à superfície das hemácias e ocorre anemia. Qual mecanismo é mais compatível?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "IgE ligada a mastócitos causando anemia diretamente.",
+        "justificativa": "IgE medeia alergia, não opsonização eritrocitária típica.",
+        "correta": false
+      },
+      {
+        "letra": "B",
+        "texto": "Complexos solúveis depositados exclusivamente no rim.",
+        "justificativa": "Isso caracteriza tipo III, não o alvo eritrocitário descrito.",
+        "correta": false
+      },
+      {
+        "letra": "C",
+        "texto": "IgG ou IgM contra alvos eritrocitários, com complemento ou fagocitose.",
+        "justificativa": "Anticorpos ligados à célula promovem sua remoção ou lise.",
+        "correta": true
+      },
+      {
+        "letra": "D",
+        "texto": "Th2 induzindo fibrose medular imediata.",
+        "justificativa": "Não explica anticorpos na superfície das hemácias.",
+        "correta": false
+      },
+      {
+        "letra": "E",
+        "texto": "CD8 reconhecendo MHC I das hemácias maduras.",
+        "justificativa": "Hemácias maduras não apresentam MHC I típico de células nucleadas.",
+        "correta": false
+      }
+    ],
+    "gabarito": "C",
+    "resolucao_comentada": "Anticorpos ligados à célula promovem sua remoção ou lise.",
+    "origem": "Complementar",
+    "referencia": "Aula 10, slides 8–10; ED 10",
+    "dificuldade": "equivalente",
+    "imagem": null,
+    "adaptada": false,
+    "referencia_complementar": "Conhecimento imunológico geral para ressalvas e aprofundamento; sem verificação bibliográfica externa nesta etapa.",
+    "revisao": "Revisão de coerência científica e estrutural; sem consulta bibliográfica externa independente."
+  },
+  {
+    "id": "COMP-009",
+    "tema": "Hipersensibilidades",
+    "enunciado": "Após reforço de antígeno, surge lesão inflamatória localizada em indivíduo com IgG preexistente. Qual mecanismo caracteriza reação de Arthus?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "IgE e degranulação exclusiva.",
+        "justificativa": "IgE ligada ao FcεRI e degranulação caracterizam tipo I; na reação de Arthus, IgG preexistente forma complexos locais com antígeno e ativa complemento.",
+        "correta": false
+      },
+      {
+        "letra": "B",
+        "texto": "Anticorpo estimulando receptor hormonal.",
+        "justificativa": "Anticorpos contra receptores fixos, como o receptor de TSH, caracterizam tipo II funcional; Arthus depende de complexos locais de antígeno e anticorpo.",
+        "correta": false
+      },
+      {
+        "letra": "C",
+        "texto": "Citotoxicidade T sem anticorpos.",
+        "justificativa": "Citotoxicidade por T CD8 é um mecanismo do tipo IV; Arthus depende de anticorpos e recrutamento inflamatório por complemento.",
+        "correta": false
+      },
+      {
+        "letra": "D",
+        "texto": "Ausência de complemento e de leucócitos.",
+        "justificativa": "Complemento e neutrófilos participam da lesão.",
+        "correta": false
+      },
+      {
+        "letra": "E",
+        "texto": "Formação local de imunocomplexos, complemento e recrutamento de neutrófilos.",
+        "justificativa": "A reação de Arthus é hipersensibilidade III localizada.",
+        "correta": true
+      }
+    ],
+    "gabarito": "E",
+    "resolucao_comentada": "A reação de Arthus é hipersensibilidade III localizada.",
+    "origem": "Complementar",
+    "referencia": "Aula 10, slides 11–12; ED 10",
+    "dificuldade": "superior",
+    "imagem": null,
+    "adaptada": false,
+    "referencia_complementar": "Conhecimento imunológico geral para ressalvas e aprofundamento; sem verificação bibliográfica externa nesta etapa.",
+    "revisao": "Revisão de coerência científica e estrutural; sem consulta bibliográfica externa independente."
+  },
+  {
+    "id": "COMP-010",
+    "tema": "Hipersensibilidades",
+    "enunciado": "Um paciente apresenta enduração 48 horas após aplicação intradérmica de PPD. Qual mecanismo é responsável?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "IgE e histamina em minutos.",
+        "justificativa": "Esse padrão é imediato.",
+        "correta": false
+      },
+      {
+        "letra": "B",
+        "texto": "Reconhecimento por T previamente sensibilizados e recrutamento de macrófagos por citocinas.",
+        "justificativa": "A reação tardia depende de imunidade celular.",
+        "correta": true
+      },
+      {
+        "letra": "C",
+        "texto": "IgM contra hemácias.",
+        "justificativa": "Não há alvo eritrocitário no teste.",
+        "correta": false
+      },
+      {
+        "letra": "D",
+        "texto": "Deposição sistêmica de imunocomplexos.",
+        "justificativa": "O PPD provoca resposta celular localizada.",
+        "correta": false
+      },
+      {
+        "letra": "E",
+        "texto": "Produção primária de anticorpos em minutos.",
+        "justificativa": "A enduração depende de memória T, não anticorpos imediatos.",
+        "correta": false
+      }
+    ],
+    "gabarito": "B",
+    "resolucao_comentada": "A reação tardia depende de imunidade celular.",
+    "origem": "Complementar",
+    "referencia": "Aula 10; ED 11",
+    "dificuldade": "equivalente",
+    "imagem": null,
+    "adaptada": false,
+    "referencia_complementar": "Conhecimento imunológico geral para ressalvas e aprofundamento; sem verificação bibliográfica externa nesta etapa.",
+    "imagem_comentada": {
+      "arquivo": "assets/aula_10_p17.png",
+      "fonte": "Aula 10, página 17",
+      "exibir_apos_resposta": true
+    },
+    "revisao": "Revisão de coerência científica e estrutural; sem consulta bibliográfica externa independente."
+  }
+]

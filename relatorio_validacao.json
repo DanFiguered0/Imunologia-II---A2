@@ -1,0 +1,11 @@
+{
+  "questoes": 50,
+  "alternativas_fundamentadas": 250,
+  "imagens": 13,
+  "discursivas": 2,
+  "banco_original_identico": true,
+  "sintaxe_javascript": "node --check aprovado",
+  "teste_navegador": "bloqueado por política do ambiente (ERR_BLOCKED_BY_ADMINISTRATOR); teste funcional não concluído",
+  "publicacao_real": "não realizada",
+  "autorizacao_autoral": "não verificada"
+}

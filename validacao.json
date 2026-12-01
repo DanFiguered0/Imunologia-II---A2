@@ -1,0 +1,25 @@
+{
+  "questoes": 50,
+  "alternativas": 250,
+  "temas": {
+    "Hipersensibilidades": 16,
+    "Imunodeficiências": 12,
+    "Transplantes": 5,
+    "Imunobiológicos e vacinas": 10,
+    "Imunologia tumoral": 7
+  },
+  "gabaritos": {
+    "B": 10,
+    "D": 9,
+    "C": 12,
+    "E": 9,
+    "A": 10
+  },
+  "imagens": 13,
+  "ressalvas": [
+    "Não houve verificação bibliográfica externa independente.",
+    "A fidelidade literal não é certificada; versões anteriores e ajustes registrados.",
+    "Distratores complementares de dificuldade variável; não houve teste psicométrico.",
+    "Figuras adicionais são material de revisão após resposta; direitos de reprodução pública não verificados."
+  ]
+}

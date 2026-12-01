@@ -1,0 +1,28 @@
+[
+  {
+    "id": "ANT-001",
+    "enunciado": "Distúrbios causados por respostas imunes podem ser capazes de produzir lesão tecidual e doenças, são chamados de reações de hipersensibilidade. Observe a figura abaixo e faça o que se pede a seguir.",
+    "subitens": [
+      "Qual tipo de hipersensibilidade está sendo representada na figura?",
+      "Descreva os processos que estão acontecendo na imagem, indicados pelos números de 1 a 5."
+    ],
+    "respostas": [
+      "Tipo I, imediata, mediada por IgE.",
+      "1. Alérgeno capturado por célula dendrítica e apresentação a T, com diferenciação Th2. 2. Auxílio Th2 a B, incluindo IL-4 e CD40L, induz produção de IgE. 3. IgE liga-se ao FcεRI do mastócito, sensibilizando-o. 4. Reexposição promove ligação cruzada das IgE. 5. Ativação e degranulação, com histamina e síntese de mediadores lipídicos e citocinas."
+    ],
+    "imagem": "assets/q1.png"
+  },
+  {
+    "id": "ANT-002",
+    "enunciado": "Existem diversas formas de imunodeficiências secundárias, dentre elas a síndrome de imunodeficiência causada pelo vírus da imunodeficiência humana (HIV). Nestes pacientes é comum o aparecimento de infecções oportunistas. Sobre esta condição responda:",
+    "subitens": [
+      "Cite pelo menos mais uma causa de imunodeficiências secundárias, que não seja causada por vírus.",
+      "Porque o vírus do HIV tem predileção por células T? E porque a imunodeficiência se torna tão grave?"
+    ],
+    "respostas": [
+      "Quimioterapia, desnutrição grave, neoplasias ou uso de imunossupressores.",
+      "A gp120 reconhece CD4 e correceptores CCR5 ou CXCR4; a fusão envolve gp41. A redução de T CD4 prejudica ativação de macrófagos, auxílio a B e manutenção de respostas T citotóxicas, favorecendo infecções oportunistas."
+    ],
+    "imagem": null
+  }
+]

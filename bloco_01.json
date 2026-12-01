@@ -1,0 +1,567 @@
+[
+  {
+    "id": "ANT-001",
+    "tema": "Hipersensibilidades",
+    "enunciado": "Distúrbios causados por respostas imunes podem produzir lesão tecidual e doenças. Observe a figura e identifique o tipo de hipersensibilidade e a sequência dos eventos 1 a 5.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Tipo II: ativação de Th1, IgG, complemento, opsonização e fagocitose.",
+        "justificativa": "Tipo II envolve IgG ou IgM contra antígenos fixos em células ou matriz, com opsonização, complemento ou alteração funcional. A figura mostra IgE e mastócitos, próprios do tipo I.",
+        "correta": false
+      },
+      {
+        "letra": "B",
+        "texto": "Tipo I: apresentação do alérgeno e diferenciação Th2; ativação de B e produção de IgE; ligação da IgE ao FcεRI; reexposição e ligação cruzada; degranulação.",
+        "justificativa": "A sensibilização depende de Th2 e troca de classe para IgE; a reexposição agrega FcεRI e desencadeia mediadores.",
+        "correta": true
+      },
+      {
+        "letra": "C",
+        "texto": "Tipo III: formação de IgG, deposição vascular, complemento, neutrófilos e necrose.",
+        "justificativa": "Tipo III envolve complexos de antígenos solúveis com anticorpos, deposição tecidual e recrutamento de neutrófilos pelo complemento. Não corresponde à ligação cruzada de IgE na figura.",
+        "correta": false
+      },
+      {
+        "letra": "D",
+        "texto": "Tipo IV: apresentação, Th17, recrutamento de neutrófilos, citotoxicidade e necrose.",
+        "justificativa": "Tipo IV depende de células T efetoras, não de IgE ligada ao mastócito.",
+        "correta": false
+      },
+      {
+        "letra": "E",
+        "texto": "Tipo I: produção de IgM, ligação ao FcγR, ativação de complemento e lise.",
+        "justificativa": "IgM não sensibiliza mastócitos via FcεRI.",
+        "correta": false
+      }
+    ],
+    "gabarito": "B",
+    "resolucao_comentada": "A sensibilização depende de Th2 e troca de classe para IgE; a reexposição agrega FcεRI e desencadeia mediadores.",
+    "origem": "Prova 2367636.1",
+    "referencia": "Prova Q1, páginas 1–2; aula 10; ED 12",
+    "dificuldade": "equivalente",
+    "imagem": "assets/q1.png",
+    "adaptada": true,
+    "original": {
+      "enunciado": "Distúrbios causados por respostas imunes podem ser capazes de produzir lesão tecidual e doenças, são chamados de reações de hipersensibilidade. Observe a figura abaixo e faça o que se pede a seguir.",
+      "subitens": [
+        "Qual tipo de hipersensibilidade está sendo representada na figura?",
+        "Descreva os processos que estão acontecendo na imagem, indicados pelos números de 1 a 5."
+      ],
+      "respostas": [
+        "Tipo I, imediata, mediada por IgE.",
+        "1. Alérgeno capturado por célula dendrítica e apresentação a T, com diferenciação Th2. 2. Auxílio Th2 a B, incluindo IL-4 e CD40L, induz produção de IgE. 3. IgE liga-se ao FcεRI do mastócito, sensibilizando-o. 4. Reexposição promove ligação cruzada das IgE. 5. Ativação e degranulação, com histamina e síntese de mediadores lipídicos e citocinas."
+      ]
+    },
+    "referencia_complementar": "Conhecimento imunológico geral para ressalvas e aprofundamento; sem verificação bibliográfica externa nesta etapa.",
+    "revisao": "Revisão de coerência científica e estrutural; sem consulta bibliográfica externa independente."
+  },
+  {
+    "id": "ANT-002",
+    "tema": "Imunodeficiências",
+    "enunciado": "Existem diversas formas de imunodeficiências secundárias, dentre elas a causada pelo HIV. Qual alternativa associa uma causa não viral, o tropismo do HIV e a gravidade da deficiência?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Deficiência congênita de RAG; ligação a CD8; perda de citotoxicidade.",
+        "justificativa": "RAG é causa primária e HIV utiliza CD4, não CD8 como receptor principal.",
+        "correta": false
+      },
+      {
+        "letra": "B",
+        "texto": "Quimioterapia; ligação a CD19; ausência seletiva de anticorpos.",
+        "justificativa": "Quimioterapia é adquirida, mas CD19 não é o receptor de entrada do HIV.",
+        "correta": false
+      },
+      {
+        "letra": "C",
+        "texto": "Desnutrição; ligação exclusiva a CCR5 sem CD4; perda de neutrófilos.",
+        "justificativa": "CCR5 atua como correceptor; CD4 é receptor principal e a perda de T auxiliares é central.",
+        "correta": false
+      },
+      {
+        "letra": "D",
+        "texto": "Quimioterapia; ligação de gp120 a CD4 e correceptor CCR5 ou CXCR4; prejuízo da ativação de macrófagos, B e outras células T.",
+        "justificativa": "A perda de T CD4 compromete a coordenação da imunidade celular e humoral, favorecendo infecções oportunistas.",
+        "correta": true
+      },
+      {
+        "letra": "E",
+        "texto": "Aplasia tímica congênita; ligação a MHC II; perda isolada de IgE.",
+        "justificativa": "Aplasia congênita é primária e MHC II não é receptor de entrada viral.",
+        "correta": false
+      }
+    ],
+    "gabarito": "D",
+    "resolucao_comentada": "A perda de T CD4 compromete a coordenação da imunidade celular e humoral, favorecendo infecções oportunistas.",
+    "origem": "Prova 2367636.1",
+    "referencia": "Prova Q2, página 2; aula 11; ED 24–26",
+    "dificuldade": "equivalente",
+    "imagem": null,
+    "adaptada": true,
+    "original": {
+      "enunciado": "Existem diversas formas de imunodeficiências secundárias, dentre elas a síndrome de imunodeficiência causada pelo vírus da imunodeficiência humana (HIV). Nestes pacientes é comum o aparecimento de infecções oportunistas. Sobre esta condição responda:",
+      "subitens": [
+        "Cite pelo menos mais uma causa de imunodeficiências secundárias, que não seja causada por vírus.",
+        "Porque o vírus do HIV tem predileção por células T? E porque a imunodeficiência se torna tão grave?"
+      ],
+      "respostas": [
+        "Quimioterapia, desnutrição grave, neoplasias ou uso de imunossupressores.",
+        "A gp120 reconhece CD4 e correceptores CCR5 ou CXCR4; a fusão envolve gp41. A redução de T CD4 prejudica ativação de macrófagos, auxílio a B e manutenção de respostas T citotóxicas, favorecendo infecções oportunistas."
+      ]
+    },
+    "referencia_complementar": "Conhecimento imunológico geral para ressalvas e aprofundamento; sem verificação bibliográfica externa nesta etapa.",
+    "revisao": "Revisão de coerência científica e estrutural; sem consulta bibliográfica externa independente."
+  },
+  {
+    "id": "ANT-003",
+    "tema": "Imunodeficiências",
+    "enunciado": "A síndrome de Di George é uma doença rara causada por um defeito congênito no timo, nas glândulas paratireoides e na aorta. Considerando a forma completa, com aplasia tímica, sobre esta imunodeficiência podemos afirmar que:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "O indivíduo portador da síndrome terá linfócitos B produzindo anticorpos normalmente.",
+        "justificativa": "A falta de auxílio T pode comprometer respostas humorais dependentes de T.",
+        "correta": false
+      },
+      {
+        "letra": "B",
+        "texto": "O indivíduo portador da síndrome terá linfócitos T desenvolvidos normalmente.",
+        "justificativa": "O timo é necessário à maturação e seleção de T.",
+        "correta": false
+      },
+      {
+        "letra": "C",
+        "texto": "Na forma completa, pode haver imunodeficiência combinada grave, uma vez que podem estar alteradas tanto a imunidade humoral quanto celular.",
+        "justificativa": "Na forma completa, a ausência de T maduros compromete a resposta celular e a cooperação T-B; formas parciais não são necessariamente graves.",
+        "correta": true
+      },
+      {
+        "letra": "D",
+        "texto": "É uma imunodeficiência secundária causada por um defeito no timo.",
+        "justificativa": "O defeito congênito caracteriza imunodeficiência primária.",
+        "correta": false
+      },
+      {
+        "letra": "E",
+        "texto": "Nas SCID não existem problemas na imunidade celular.",
+        "justificativa": "O comprometimento de T é central nas SCID.",
+        "correta": false
+      }
+    ],
+    "gabarito": "C",
+    "resolucao_comentada": "Na forma completa, a ausência de T maduros compromete a resposta celular e a cooperação T-B; formas parciais não são necessariamente graves.",
+    "origem": "Prova 2367636.1",
+    "referencia": "Prova Q3, página 2; aula 11; ED 18,20",
+    "dificuldade": "equivalente",
+    "imagem": null,
+    "adaptada": true,
+    "nota_adaptacao": "Original classifica genericamente DiGeorge como SCID; foi especificada a forma completa.",
+    "original": {
+      "enunciado": "A síndrome de Di George é uma doença rara causada por um defeito congênito no timo, nas glândulas paratireoides e na aorta. É considerada uma imunodeficiência severa grave (SCID). Sobre esta imunodeficiência podemos afirmar que",
+      "alternativas": [
+        "O indivíduo portador da síndrome terá linfócitos B produzindo anticorpos normalmente.",
+        "O indivíduo portador da síndrome terá linfócitos T desenvolvidos normalmente.",
+        "É um tipo de SCID (imunodeficiência combinada grave), uma vez que podem estar alteradas tanto a imunidade humoral quanto celular.",
+        "É uma imunodeficiência secundária causada por um defeito no timo.",
+        "Nas SCID não existem problemas na imunidade celular."
+      ]
+    },
+    "referencia_complementar": "Conhecimento imunológico geral para ressalvas e aprofundamento; sem verificação bibliográfica externa nesta etapa.",
+    "revisao": "Revisão de coerência científica e estrutural; sem consulta bibliográfica externa independente."
+  },
+  {
+    "id": "ANT-004",
+    "tema": "Transplantes",
+    "enunciado": "O transplante de células-tronco hematopoiéticas (TCTH) é uma abordagem terapêutica importante no tratamento de diversas condições, como imunodeficiências primárias graves. Após o transplante, o sistema imunológico do paciente é reconstituído, uma vez que as células-tronco transplantadas geram novas células imunes. Essa renovação levanta questões sobre a imunidade adquirida antes do procedimento. Considere um paciente com imunodeficiência primária que recebeu um transplante de células-tronco hematopoiéticas. Com base nos processos imunológicos relacionados ao TCTH, analise as alternativas a seguir e identifique a correta:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Pacientes transplantados devem evitar vacinas durante toda a vida, pois o sistema imunológico reconstruído é incapaz de responder adequadamente a esses estímulos.",
+        "justificativa": "A reconstituição permite revacinação planejada; vacinas vivas exigem critérios específicos.",
+        "correta": false
+      },
+      {
+        "letra": "B",
+        "texto": "Após o transplante, o paciente mantém a imunidade adquirida anteriormente, pois as células-tronco transplantadas preservam a memória imunológica do organismo receptor.",
+        "justificativa": "Células-tronco não carregam necessariamente a memória antigênica do receptor.",
+        "correta": false
+      },
+      {
+        "letra": "C",
+        "texto": "O paciente deve ser submetido a um cronograma de revacinação, pois o transplante pode reduzir ou eliminar a proteção imunológica prévia, tornando-o suscetível a infecções preveníveis.",
+        "justificativa": "A reconstituição e o condicionamento podem reduzir anticorpos e memória; revacinação recupera proteção.",
+        "correta": true
+      },
+      {
+        "letra": "D",
+        "texto": "Durante o processo de regeneração imunológica, a memória imunológica é restaurada de forma espontânea, eliminando a necessidade de intervenções vacinais.",
+        "justificativa": "Novos linfócitos não recuperam automaticamente todas as especificidades anteriores.",
+        "correta": false
+      },
+      {
+        "letra": "E",
+        "texto": "Apenas vacinas de toxóide são indicadas após o transplante, pois essas promovem a ativação mais eficaz do novo sistema imunológico.",
+        "justificativa": "Diversas vacinas não vivas são indicadas conforme cronograma.",
+        "correta": false
+      }
+    ],
+    "gabarito": "C",
+    "resolucao_comentada": "A reconstituição e o condicionamento podem reduzir anticorpos e memória; revacinação recupera proteção.",
+    "origem": "Prova 2367636.1",
+    "referencia": "Prova Q4, página 2; aulas 07–09, TCTH",
+    "dificuldade": "equivalente",
+    "imagem": null,
+    "adaptada": true,
+    "nota_adaptacao": "Ajuste da afirmação absoluta sobre perda de memória imunológica.",
+    "original": {
+      "alternativa_C": "O paciente deve ser submetido a um cronograma de revacinação, pois o transplante elimina a memória imunológica prévia, tornando-o suscetível a infecções preveníveis.",
+      "enunciado": "O transplante de células-tronco hematopoiéticas (TCTH) é uma abordagem terapêutica importante no tratamento de diversas condições, como imunodeficiências primárias graves. Após o transplante, o sistema imunológico do paciente é completamente renovado, uma vez que as células-tronco transplantadas geram novas células imunes. Essa renovação levanta questões sobre a imunidade adquirida antes do procedimento. Considere um paciente com imunodeficiência primária que recebeu um transplante de células-tronco hematopoiéticas. Com base nos processos imunológicos relacionados ao TCTH, analise as alternativas a seguir e identifique a correta:",
+      "alternativas": [
+        "Pacientes transplantados devem evitar vacinas durante toda a vida, pois o sistema imunológico reconstruído é incapaz de responder adequadamente a esses estímulos.",
+        "Após o transplante, o paciente mantém a imunidade adquirida anteriormente, pois as células-tronco transplantadas preservam a memória imunológica do organismo receptor.",
+        "O paciente deve ser submetido a um cronograma de revacinação, pois o transplante elimina a memória imunológica prévia, tornando-o suscetível a infecções preveníveis.",
+        "Durante o processo de regeneração imunológica, a memória imunológica é restaurada de forma espontânea, eliminando a necessidade de intervenções vacinais.",
+        "Apenas vacinas de toxóide são indicadas após o transplante, pois essas promovem a ativação mais eficaz do novo sistema imunológico."
+      ]
+    },
+    "referencia_complementar": "Conhecimento imunológico geral para ressalvas e aprofundamento; sem verificação bibliográfica externa nesta etapa.",
+    "revisao": "Revisão de coerência científica e estrutural; sem consulta bibliográfica externa independente."
+  },
+  {
+    "id": "ANT-005",
+    "tema": "Imunobiológicos e vacinas",
+    "enunciado": "João, 32 anos, trabalha como motorista de transporte público em uma grande cidade. Recentemente, ele recebeu uma dose de uma vacina contra COVID-19 baseada em vetor viral recombinante. Durante a consulta, João perguntou à médica como essa tecnologia funciona e por que ele pode ter apresentado febre e dor no braço após a aplicação. A médica explicou que essa vacina utiliza um adenovírus modificado para carregar o material genético do SARS-CoV-2, induzindo uma resposta imunológica robusta. Ela também mencionou que vacinas de vetores recombinantes apresentam vantagens como a indução de imunidade robusta com uma ou poucas doses. Com base nas informações do caso e no conhecimento sobre vacinas de vetores recombinantes, assinale a alternativa correta:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "A produção de vacinas de vetores recombinantes é simplificada, dispensando tecnologia avançada para manter sua estabilidade.",
+        "justificativa": "Engenharia do vetor, produção e controle de estabilidade exigem tecnologia especializada.",
+        "correta": false
+      },
+      {
+        "letra": "B",
+        "texto": "A principal vantagem das vacinas de vetores recombinantes é que não induzem resposta imunológica celular, sendo eficazes apenas para imunidade humoral.",
+        "justificativa": "Expressão intracelular do antígeno permite apresentação por MHC I e resposta T.",
+        "correta": false
+      },
+      {
+        "letra": "C",
+        "texto": "Vacinas de vetores recombinantes dependem exclusivamente da resposta celular, não induzindo resposta humoral significativa.",
+        "justificativa": "Antígenos expressos também induzem auxílio T e anticorpos.",
+        "correta": false
+      },
+      {
+        "letra": "D",
+        "texto": "Vacinas de vetores recombinantes são compostas exclusivamente por partículas virais inativadas, o que elimina completamente o risco de reações adversas.",
+        "justificativa": "Vetores transportam genes e não são simplesmente patógenos inativados; reações adversas são possíveis.",
+        "correta": false
+      },
+      {
+        "letra": "E",
+        "texto": "Vacinas de vetores recombinantes não replicantes podem combinar um perfil de segurança favorável com indução de imunidade robusta, inclusive com uma ou poucas doses.",
+        "justificativa": "O vetor entrega um gene antigênico, permitindo expressão intracelular, apresentação por MHC I e II e indução de respostas celulares e humorais. Segurança, eficácia e número de doses dependem da plataforma e do produto.",
+        "correta": true
+      }
+    ],
+    "gabarito": "E",
+    "resolucao_comentada": "O vetor entrega um gene antigênico, permitindo expressão intracelular, apresentação por MHC I e II e indução de respostas celulares e humorais. Segurança, eficácia e número de doses dependem da plataforma e do produto.",
+    "origem": "Prova 2367636.1",
+    "referencia": "Prova Q5, páginas 2–3; aula 12; ED 30",
+    "dificuldade": "equivalente",
+    "imagem": null,
+    "adaptada": true,
+    "referencia_complementar": "Conhecimento imunológico geral para ressalvas e aprofundamento; sem verificação bibliográfica externa nesta etapa.",
+    "original": {
+      "enunciado": "João, 32 anos, trabalha como motorista de transporte público em uma grande cidade. Recentemente, ele recebeu uma dose de uma vacina contra COVID-19 baseada em vetor viral recombinante. Durante a consulta, João perguntou à médica como essa tecnologia funciona e por que ele pode ter apresentado febre e dor no braço após a aplicação. A médica explicou que essa vacina utiliza um adenovírus modificado para carregar o material genético do SARS-CoV-2, induzindo uma resposta imunológica robusta. Ela também mencionou que vacinas de vetores recombinantes apresentam vantagens como a indução de imunidade robusta com uma ou poucas doses. Com base nas informações do caso e no conhecimento sobre vacinas de vetores recombinantes, assinale a alternativa correta:",
+      "alternativas": [
+        "A produção de vacinas de vetores recombinantes é simplificada, dispensando tecnologia avançada para manter sua estabilidade.",
+        "A principal vantagem das vacinas de vetores recombinantes é que não induzem resposta imunológica celular, sendo eficazes apenas para imunidade humoral.",
+        "Vacinas de vetores recombinantes dependem exclusivamente da resposta celular, não induzindo resposta humoral significativa.",
+        "Vacinas de vetores recombinantes são compostas exclusivamente por partículas virais inativadas, o que elimina completamente o risco de reações adversas.",
+        "Vacinas de vetores recombinantes combinam a segurança de vacinas inativadas com a eficácia de vacinas atenuadas, permitindo imunidade robusta com uma ou poucas doses."
+      ]
+    },
+    "revisao": "Revisão de coerência científica e estrutural; sem consulta bibliográfica externa independente."
+  },
+  {
+    "id": "ANT-006",
+    "tema": "Imunobiológicos e vacinas",
+    "enunciado": "A história das vacinas se confunde com a história da imunologia. Vacinas estimulam respostas imunológicas protetoras do hospedeiro para combater os patógenos invasores. Sobre as vacinas podemos afirmar que:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Se a vacina induz somente a produção de anticorpos contra o patógeno, já é considerada uma vacina ideal.",
+        "justificativa": "Proteção duradoura, segurança e resposta adequada ao patógeno também importam.",
+        "correta": false
+      },
+      {
+        "letra": "B",
+        "texto": "Vacinas que contêm microrganismos inativados possuem como vantagem poderem ser administradas em imunocomprometidos.",
+        "justificativa": "Não se replicam; a resposta pode ser reduzida e a indicação depende do contexto.",
+        "correta": true
+      },
+      {
+        "letra": "C",
+        "texto": "Vacinas que utilizam microrganismos atenuados ativam LTCD8+, não apresentam risco de reversão da virulência e são seguras a todos os indivíduos.",
+        "justificativa": "Vacinas vivas podem causar doença em imunodeficientes e algumas apresentam risco de reversão.",
+        "correta": false
+      },
+      {
+        "letra": "D",
+        "texto": "As vacinas acelulares, como as de toxóide por exemplo, são bastante imunogênicas e ativam o sistema imune sem a necessidade de adjuvantes.",
+        "justificativa": "Antígenos purificados frequentemente precisam de adjuvantes.",
+        "correta": false
+      },
+      {
+        "letra": "E",
+        "texto": "Os adjuvantes são indispensáveis em todas as vacinas de vírus atenuados para ativar o sistema imune.",
+        "justificativa": "Vacinas vivas atenuadas geralmente oferecem estímulos inatos próprios; adjuvantes não são indispensáveis em todas elas. A redação original era defensável em princípio, pois adjuvantes podem auxiliar a ativação imune.",
+        "correta": false
+      }
+    ],
+    "gabarito": "B",
+    "resolucao_comentada": "Não se replicam; a resposta pode ser reduzida e a indicação depende do contexto.",
+    "origem": "Prova 2367636.1",
+    "referencia": "Prova Q6, página 3; aula 12; ED 28–31",
+    "dificuldade": "equivalente",
+    "imagem": null,
+    "adaptada": true,
+    "referencia_complementar": "Conhecimento imunológico geral para ressalvas e aprofundamento; sem verificação bibliográfica externa nesta etapa.",
+    "original": {
+      "enunciado": "A história das vacinas se confunde com a história da imunologia. Vacinas estimulam respostas imunológicas protetoras do hospedeiro para combater os patógenos invasores. Sobre as vacinas podemos afirmar que:",
+      "alternativas": [
+        "Se a vacina induz somente a produção de anticorpos contra o patógeno, já é considerada uma vacina ideal.",
+        "Vacinas que contêm microrganismos inativados possuem como vantagem poderem ser administradas em imunocomprometidos.",
+        "Vacinas que utilizam microrganismos atenuados ativam LTCD8+, não apresentam risco de reversão da virulência e são seguras a todos os indivíduos.",
+        "As vacinas acelulares, como as de toxóide por exemplo, são bastante imunogênicas e ativam o sistema imune sem a necessidade de adjuvantes.",
+        "Os adjuvantes colocados nas vacinas de vírus atenuados auxiliam na ativação do sistema imune."
+      ]
+    },
+    "revisao": "Revisão de coerência científica e estrutural; sem consulta bibliográfica externa independente."
+  },
+  {
+    "id": "ANT-007",
+    "tema": "Hipersensibilidades",
+    "enunciado": "Carlos, 45 anos, foi picado por uma cobra em uma trilha e foi atendido em uma unidade de saúde, onde recebeu soro antiofídico para neutralizar o veneno. Cerca de 7 dias após o tratamento, ele apresentou febre, dores articulares, manchas avermelhadas na pele e inchaço nas articulações. Exames laboratoriais indicaram inflamação sistêmica, e o médico suspeitou de uma reação imunológica causada pela terapia com soro, causando sintomas inflamatórios. Com base no caso clínico e nos conhecimentos sobre reações de hipersensibilidade, assinale a alternativa correta:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "A hipersensibilidade tipo II é a principal responsável pela reação ao soro antiofídico, envolvendo citotoxicidade mediada por anticorpos IgE.",
+        "justificativa": "Tipo II envolve principalmente IgG ou IgM contra alvos celulares ou teciduais.",
+        "correta": false
+      },
+      {
+        "letra": "B",
+        "texto": "A reação observada em Carlos é um exemplo clássico de hipersensibilidade tipo I, caracterizada por liberação rápida de histamina e mediadores inflamatórios.",
+        "justificativa": "O intervalo de dias e artralgia sugerem doença do soro, não reação imediata.",
+        "correta": false
+      },
+      {
+        "letra": "C",
+        "texto": "A doença do soro é uma reação de hipersensibilidade tipo III, causada pela formação e deposição de imunocomplexos que levam à inflamação sistêmica e sintomas como febre e artralgia.",
+        "justificativa": "Complexos antígeno-anticorpo ativam complemento e recrutam leucócitos em tecidos.",
+        "correta": true
+      },
+      {
+        "letra": "D",
+        "texto": "A manifestação clínica da doença do soro ocorre geralmente nas primeiras horas após a administração do soro, devido à ativação imediata dos mastócitos.",
+        "justificativa": "A formação de anticorpos e complexos costuma levar dias.",
+        "correta": false
+      },
+      {
+        "letra": "E",
+        "texto": "A hipersensibilidade tipo IV é mediada por imunocomplexos e está associada a reações agudas de hipersensibilidade causadas por soros.",
+        "justificativa": "Tipo IV é mediada por células T.",
+        "correta": false
+      }
+    ],
+    "gabarito": "C",
+    "resolucao_comentada": "Complexos antígeno-anticorpo ativam complemento e recrutam leucócitos em tecidos.",
+    "origem": "Prova 2367636.1",
+    "referencia": "Prova Q7, página 3; aula 10; ED 10",
+    "dificuldade": "equivalente",
+    "imagem": null,
+    "adaptada": false,
+    "referencia_complementar": "Conhecimento imunológico geral para ressalvas e aprofundamento; sem verificação bibliográfica externa nesta etapa.",
+    "original": {
+      "enunciado": "Carlos, 45 anos, foi picado por uma cobra em uma trilha e foi atendido em uma unidade de saúde, onde recebeu soro antiofídico para neutralizar o veneno. Cerca de 7 dias após o tratamento, ele apresentou febre, dores articulares, manchas avermelhadas na pele e inchaço nas articulações. Exames laboratoriais indicaram inflamação sistêmica, e o médico suspeitou de uma reação imunológica causada pela terapia com soro, causando sintomas inflamatórios. Com base no caso clínico e nos conhecimentos sobre reações de hipersensibilidade, assinale a alternativa correta:",
+      "alternativas": [
+        "A hipersensibilidade tipo II é a principal responsável pela reação ao soro antiofídico, envolvendo citotoxicidade mediada por anticorpos IgE.",
+        "A reação observada em Carlos é um exemplo clássico de hipersensibilidade tipo I, caracterizada por liberação rápida de histamina e mediadores inflamatórios.",
+        "A doença do soro é uma reação de hipersensibilidade tipo III, causada pela formação e deposição de imunocomplexos que levam à inflamação sistêmica e sintomas como febre e artralgia.",
+        "A manifestação clínica da doença do soro ocorre geralmente nas primeiras horas após a administração do soro, devido à ativação imediata dos mastócitos.",
+        "A hipersensibilidade tipo IV é mediada por imunocomplexos e está associada a reações agudas de hipersensibilidade causadas por soros."
+      ]
+    },
+    "revisao": "Revisão de coerência científica e estrutural; sem consulta bibliográfica externa independente."
+  },
+  {
+    "id": "ANT-008",
+    "tema": "Imunodeficiências",
+    "enunciado": "Existem diversas formas de imunodeficiências secundárias, dentre elas a síndrome de imunodeficiência causada pelo vírus da imunodeficiência humana (HIV). Sobre as imunodeficiências secundárias assinale a alternativa correta:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Podem ser causadas por quimioterápicos ou tumores de medula óssea.",
+        "justificativa": "Ambos podem comprometer produção ou função das células imunes de forma adquirida.",
+        "correta": true
+      },
+      {
+        "letra": "B",
+        "texto": "Alteram desde o nascimento a maturação de células T e B.",
+        "justificativa": "Defeitos congênitos de maturação são típicos de imunodeficiências primárias.",
+        "correta": false
+      },
+      {
+        "letra": "C",
+        "texto": "Acometem o indivíduo desde o nascimento.",
+        "justificativa": "São adquiridas, embora possam surgir cedo na vida.",
+        "correta": false
+      },
+      {
+        "letra": "D",
+        "texto": "Um dos exemplos são as SCID (imunodeficiências severas combinadas).",
+        "justificativa": "SCID clássicas decorrem de defeitos primários.",
+        "correta": false
+      },
+      {
+        "letra": "E",
+        "texto": "Podem ser causadas por defeitos congênitos no timo.",
+        "justificativa": "Defeito tímico congênito é primário.",
+        "correta": false
+      }
+    ],
+    "gabarito": "A",
+    "resolucao_comentada": "Ambos podem comprometer produção ou função das células imunes de forma adquirida.",
+    "origem": "Prova 2367636.1",
+    "referencia": "Prova Q8, página 3; aula 11; ED 17,24",
+    "dificuldade": "equivalente",
+    "imagem": null,
+    "adaptada": false,
+    "referencia_complementar": "Conhecimento imunológico geral para ressalvas e aprofundamento; sem verificação bibliográfica externa nesta etapa.",
+    "original": {
+      "enunciado": "Existem diversas formas de imunodeficiências secundárias, dentre elas a síndrome de imunodeficiência causada pelo vírus da imunodeficiência humana (HIV). Sobre as imunodeficiências secundárias assinale a alternativa correta:",
+      "alternativas": [
+        "Podem ser causadas por quimioterápicos ou tumores de medula óssea.",
+        "Alteram desde o nascimento a maturação de células T e B.",
+        "Acometem o indivíduo desde o nascimento.",
+        "Um dos exemplos são as SCID (imunodeficiências severas combinadas).",
+        "Podem ser causadas por defeitos congênitos no timo."
+      ]
+    },
+    "revisao": "Revisão de coerência científica e estrutural; sem consulta bibliográfica externa independente."
+  },
+  {
+    "id": "ANT-009",
+    "tema": "Hipersensibilidades",
+    "enunciado": "Marcos, 12 anos, foi levado ao pronto-socorro apresentando tosse, dispneia e sibilância, especialmente à noite e após atividades físicas. Sua mãe relatou que ele reage frequentemente à poeira e pelo de animais, com crises de piora progressiva ao longo dos anos. Durante o exame clínico, o médico destacou a importância de entender os mecanismos imunológicos associados à asma e a outras condições relacionadas a hipersensibilidades, que podem variar quanto à resposta imunológica e às manifestações clínicas. Com base no caso apresentado e no conhecimento sobre hipersensibilidades, assinale a alternativa correta:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "A inflamação crônica em reações de hipersensibilidade tipo I, como na asma de Marcos, pode levar ao remodelamento brônquico, caracterizado por hipertrofia muscular, espessamento das paredes das vias aéreas e deposição de colágeno.",
+        "justificativa": "Inflamação persistente de vias aéreas pode induzir fibrose subepitelial e alterações musculares.",
+        "correta": true
+      },
+      {
+        "letra": "B",
+        "texto": "Marcos apresenta hipersensibilidade tipo II, mediada por anticorpos IgG ou IgM, responsável pelas reações que levam à destruição celular nas vias aéreas.",
+        "justificativa": "O quadro alérgico sugere resposta tipo 2 com IgE, não citotoxicidade por IgG/IgM.",
+        "correta": false
+      },
+      {
+        "letra": "C",
+        "texto": "A hipersensibilidade tipo IV está associada a reações tardias, que dependem da ativação de linfócitos T em vez de anticorpos, assim como no caso de Marcos.",
+        "justificativa": "A fase tardia da alergia não transforma o mecanismo em tipo IV.",
+        "correta": false
+      },
+      {
+        "letra": "D",
+        "texto": "A hipersensibilidade tipo I, frequentemente observada na asma de Marcos, limita-se a reações transitórias e não envolve mudanças estruturais permanentes nas vias aéreas.",
+        "justificativa": "Inflamação recorrente pode gerar remodelamento persistente.",
+        "correta": false
+      },
+      {
+        "letra": "E",
+        "texto": "O paciente tem hipersensibilidade tipo III, como em algumas manifestações de doenças autoimunes, resulta da formação de imunocomplexos que podem causar inflamação em órgãos específicos.",
+        "justificativa": "Imunocomplexos não explicam o padrão alérgico descrito.",
+        "correta": false
+      }
+    ],
+    "gabarito": "A",
+    "resolucao_comentada": "Inflamação persistente de vias aéreas pode induzir fibrose subepitelial e alterações musculares.",
+    "origem": "Prova 2367636.1",
+    "referencia": "Prova Q9, páginas 3–4; aula 10; ED 12–15",
+    "dificuldade": "equivalente",
+    "imagem": null,
+    "adaptada": false,
+    "referencia_complementar": "Conhecimento imunológico geral para ressalvas e aprofundamento; sem verificação bibliográfica externa nesta etapa.",
+    "original": {
+      "enunciado": "Marcos, 12 anos, foi levado ao pronto-socorro apresentando tosse, dispneia e sibilância, especialmente à noite e após atividades físicas. Sua mãe relatou que ele reage frequentemente à poeira e pelo de animais, com crises de piora progressiva ao longo dos anos. Durante o exame clínico, o médico destacou a importância de entender os mecanismos imunológicos associados à asma e a outras condições relacionadas a hipersensibilidades, que podem variar quanto à resposta imunológica e às manifestações clínicas. Com base no caso apresentado e no conhecimento sobre hipersensibilidades, assinale a alternativa correta:",
+      "alternativas": [
+        "A inflamação crônica em reações de hipersensibilidade tipo I, como na asma de Marcos, pode levar ao remodelamento brônquico, caracterizado por hipertrofia muscular, espessamento das paredes das vias aéreas e deposição de colágeno.",
+        "Marcos apresenta hipersensibilidade tipo II, mediada por anticorpos IgG ou IgM, responsável pelas reações que levam à destruição celular nas vias aéreas.",
+        "A hipersensibilidade tipo IV está associada a reações tardias, que dependem da ativação de linfócitos T em vez de anticorpos, assim como no caso de Marcos.",
+        "A hipersensibilidade tipo I, frequentemente observada na asma de Marcos, limita-se a reações transitórias e não envolve mudanças estruturais permanentes nas vias aéreas.",
+        "O paciente tem hipersensibilidade tipo III, como em algumas manifestações de doenças autoimunes, resulta da formação de imunocomplexos que podem causar inflamação em órgãos específicos."
+      ]
+    },
+    "revisao": "Revisão de coerência científica e estrutural; sem consulta bibliográfica externa independente."
+  },
+  {
+    "id": "ANT-010",
+    "tema": "Hipersensibilidades",
+    "enunciado": "A anafilaxia sistêmica é uma reação alérgica aguda e potencialmente fatal, desencadeada por uma resposta imunológica exagerada a alérgenos como medicamentos, alimentos e picadas de insetos. Essa condição envolve a ativação de mastócitos e basófilos, com liberação de mediadores inflamatórios que podem comprometer múltiplos sistemas do organismo, resultando em manifestações clínicas variadas. O reconhecimento rápido dessa reação é fundamental para prevenir complicações graves e salvar vidas. Com base no conhecimento sobre anafilaxia sistêmica, assinale a alternativa correta:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "O choque anafilático ocorre devido ao aumento da resistência vascular periférica e da pressão arterial.",
+        "justificativa": "Vasodilatação e extravasamento vascular reduzem pressão e perfusão.",
+        "correta": false
+      },
+      {
+        "letra": "B",
+        "texto": "A reação anafilática sistêmica é sempre limitada ao sistema cutâneo, sem envolver os sistemas respiratório ou cardiovascular.",
+        "justificativa": "Pode comprometer vias aéreas e circulação, inclusive sem manifestações cutâneas.",
+        "correta": false
+      },
+      {
+        "letra": "C",
+        "texto": "Entre os sinais e sintomas típicos da anafilaxia sistêmica estão urticária, edema de glote, broncoespasmo, hipotensão e taquicardia.",
+        "justificativa": "Mediadores vasoativos e broncoconstritores explicam manifestações multissistêmicas.",
+        "correta": true
+      },
+      {
+        "letra": "D",
+        "texto": "A anafilaxia sistêmica se manifesta lentamente, geralmente após várias horas da exposição ao alérgeno desencadeante.",
+        "justificativa": "O início costuma ser rápido, em minutos a poucas horas.",
+        "correta": false
+      },
+      {
+        "letra": "E",
+        "texto": "A anafilaxia sistêmica é causada exclusivamente pela liberação de histamina pelos mastócitos, sem participação de outros mediadores inflamatórios.",
+        "justificativa": "Leucotrienos, prostaglandinas e outros mediadores também participam.",
+        "correta": false
+      }
+    ],
+    "gabarito": "C",
+    "resolucao_comentada": "Mediadores vasoativos e broncoconstritores explicam manifestações multissistêmicas.",
+    "origem": "Prova 2367636.1",
+    "referencia": "Prova Q10, página 4; aula 10; ED 16",
+    "dificuldade": "equivalente",
+    "imagem": null,
+    "adaptada": false,
+    "referencia_complementar": "Conhecimento imunológico geral para ressalvas e aprofundamento; sem verificação bibliográfica externa nesta etapa.",
+    "original": {
+      "enunciado": "A anafilaxia sistêmica é uma reação alérgica aguda e potencialmente fatal, desencadeada por uma resposta imunológica exagerada a alérgenos como medicamentos, alimentos e picadas de insetos. Essa condição envolve a ativação de mastócitos e basófilos, com liberação de mediadores inflamatórios que podem comprometer múltiplos sistemas do organismo, resultando em manifestações clínicas variadas. O reconhecimento rápido dessa reação é fundamental para prevenir complicações graves e salvar vidas. Com base no conhecimento sobre anafilaxia sistêmica, assinale a alternativa correta:",
+      "alternativas": [
+        "O choque anafilático ocorre devido ao aumento da resistência vascular periférica e da pressão arterial.",
+        "A reação anafilática sistêmica é sempre limitada ao sistema cutâneo, sem envolver os sistemas respiratório ou cardiovascular.",
+        "Entre os sinais e sintomas típicos da anafilaxia sistêmica estão urticária, edema de glote, broncoespasmo, hipotensão e taquicardia.",
+        "A anafilaxia sistêmica se manifesta lentamente, geralmente após várias horas da exposição ao alérgeno desencadeante.",
+        "A anafilaxia sistêmica é causada exclusivamente pela liberação de histamina pelos mastócitos, sem participação de outros mediadores inflamatórios."
+      ]
+    },
+    "revisao": "Revisão de coerência científica e estrutural; sem consulta bibliográfica externa independente."
+  }
+]
